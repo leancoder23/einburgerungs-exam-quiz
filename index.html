@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Einbürgerungstest Quiz</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script  src="app.js"></script>
+</head>
+<body>
+
+    <div class="quiz-container" x-data="quizApp()" x-cloak>
+        
+        <template x-if="loading">
+            <div class="quiz-body" style="text-align: center; padding: 40px;">
+                <p>Lade Quiz...</p>
+            </div>
+        </template>
+
+        <template x-if="!loading && loadError">
+            <div class="quiz-body" style="text-align: center; padding: 40px;">
+                <p style="color: red; font-weight: 600;">
+                    Error loading quiz data.
+                </p>
+            </div>
+        </template>
+
+        <template x-if="!loading && !loadError">
+            <div>
+                <template x-if="!quizOver">
+                    <div>
+                        <div class="quiz-header">
+                            <div class="nav-container">
+                                <label for="question-nav">Frage:</label>
+                                <select id="question-nav" x-model.number="currentIndex">
+                                    <template x-for="(question, index) in questions" :key="index">
+                                        <option :value="index" x-text="`${index + 1} von ${questions.length}`" :selected="currentIndex==index"></option>
+                                    </template>
+                                </select>
+                            </div>
+
+                            <div class="header-controls">
+                                <span class="score" x-text="`Punkte: ${score}`"></span>
+                                <button @click="restartQuiz()" class="btn-restart" title="Quiz neu starten">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                        <path d="M8 3a5 5 0 1 0 4.546 2.914.5.5 0 0 1 .908-.417A6 6 0 1 1 8 2z"/>
+                                        <path d="M8 4.466V.5a.5.5 0 0 1 .814-.39l3 1.5a.5.5 0 0 1 0 .78l-3 1.5a.5.5 0 0 1-.814-.39z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <template x-if="currentQuestion">
+                            <div class="quiz-body">
+                                <div class="question-card">
+                                    <h2 class="question-text" x-text="currentQuestion.text"></h2>
+                                    <template x-if="currentQuestion.image">
+                                        <img :src="currentQuestion.image" alt="Fragebild" class="question-image">
+                                    </template>
+                                </div>
+
+                                <div class="options-list">
+                                    <template x-for="(option, index) in currentQuestion.options" :key="index">
+                                        <button 
+                                            class="option-btn"
+                                            @click="selectAnswer(index)"
+                                            :disabled="answered"
+                                            :class="{
+                                                'selected': selectedAnswer === index,
+                                                'correct': answered && index === currentQuestion.answerIndex,
+                                                'incorrect': answered && selectedAnswer === index && index !== currentQuestion.answerIndex
+                                            }"
+                                            x-text="option">
+                                        </button>
+                                    </template>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <template x-if="!answered">
+                                        <button 
+                                            class="action-btn submit" 
+                                            @click="submitAnswer" 
+                                            :disabled="selectedAnswer === null">
+                                            Antworten
+                                        </button>
+                                    </template>
+                                    <template x-if="answered">
+                                        <button class="action-btn next" @click="nextQuestion">
+                                            Nächste Frage
+                                        </button>
+                                    </template>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+
+                <template x-if="quizOver">
+                    <div class="quiz-results">
+                        <h2>Quiz beendet!</h2>
+                        <p>
+                            Du hast <strong x-text="score"></strong> von 
+                            <strong x-text="questions.length"></strong> 
+                            Fragen richtig beantwortet.
+                        </p>
+                        <button class="action-btn restart" @click="restartQuiz()">
+                            Quiz neu starten
+                        </button>
+                    </div>
+                </template>
+            </div>
+        </template>
+        
+    </div>
+</body>
+</html>

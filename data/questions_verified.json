@@ -1,0 +1,4604 @@
+[
+  {
+    "id": 1,
+    "text": "In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …",
+    "options": [
+      "hier Religionsfreiheit gilt.",
+      "die Menschen Steuern zahlen.",
+      "die Menschen das Wahlrecht haben.",
+      "hier Meinungsfreiheit gilt."
+    ],
+    "answerIndex": 3,
+    "answerText": "hier Meinungsfreiheit gilt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 1
+  },
+  {
+    "id": 2,
+    "text": "In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am …",
+    "options": [
+      "Geschichtsunterricht teilnimmt.",
+      "Religionsunterricht teilnimmt.",
+      "Politikunterricht teilnimmt.",
+      "Sprachunterricht teilnimmt."
+    ],
+    "answerIndex": 1,
+    "answerText": "Religionsunterricht teilnimmt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 2
+  },
+  {
+    "id": 3,
+    "text": "Deutschland ist ein Rechtsstaat. Was ist damit gemeint?",
+    "options": [
+      "Alle Einwohnerinnen/Einwohner und der Staat müssen sich an die Gesetze halten.",
+      "Der Staat muss sich nicht an die Gesetze halten.",
+      "Nur Deutsche müssen die Gesetze befolgen.",
+      "Die Gerichte machen die Gesetze."
+    ],
+    "answerIndex": 0,
+    "answerText": "Alle Einwohnerinnen/Einwohner und der Staat müssen sich an die Gesetze halten.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 3
+  },
+  {
+    "id": 4,
+    "text": "Welches Recht gehört zu den Grundrechten in Deutschland?",
+    "options": [
+      "Waffenbesitz",
+      "Faustrecht",
+      "Meinungsfreiheit",
+      "Selbstjustiz"
+    ],
+    "answerIndex": 2,
+    "answerText": "Meinungsfreiheit",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 4
+  },
+  {
+    "id": 5,
+    "text": "Wahlen in Deutschland sind frei. Was bedeutet das?",
+    "options": [
+      "Man darf Geld annehmen, wenn man dafür eine bestimmte Kandidatin/einen bestimmten Kandidaten wählt.",
+      "Nur Personen, die noch nie im Gefängnis waren, dürfen wählen.",
+      "Die Wählerin/der Wähler darf bei der Wahl weder beeinflusst noch zu einer bestimmten Stimmabgabe gezwungen werden und keine Nachteile durch die Wahl haben.",
+      "Alle wahlberechtigten Personen müssen wählen."
+    ],
+    "answerIndex": 2,
+    "answerText": "Die Wählerin/der Wähler darf bei der Wahl weder beeinflusst noch zu einer bestimmten Stimmabgabe gezwungen werden und keine Nachteile durch die Wahl haben.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 5
+  },
+  {
+    "id": 6,
+    "text": "Wie heißt die deutsche Verfassung?",
+    "options": [
+      "Volksgesetz",
+      "Bundesgesetz",
+      "Deutsches Gesetz",
+      "Grundgesetz"
+    ],
+    "answerIndex": 3,
+    "answerText": "Grundgesetz",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 6
+  },
+  {
+    "id": 7,
+    "text": "Welches Recht gehört zu den Grundrechten, die nach der deutschen Verfassung garantiert werden? Das Recht auf …",
+    "options": [
+      "Glaubens- und Gewissensfreiheit",
+      "Unterhaltung",
+      "Arbeit",
+      "Wohnung"
+    ],
+    "answerIndex": 0,
+    "answerText": "Glaubens- und Gewissensfreiheit",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 7
+  },
+  {
+    "id": 8,
+    "text": "Was steht nicht im Grundgesetz von Deutschland?",
+    "options": [
+      "Die Würde des Menschen ist unantastbar.",
+      "Alle sollen gleich viel Geld haben.",
+      "Jeder Mensch darf seine Meinung sagen.",
+      "Alle sind vor dem Gesetz gleich."
+    ],
+    "answerIndex": 1,
+    "answerText": "Alle sollen gleich viel Geld haben.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 8
+  },
+  {
+    "id": 9,
+    "text": "Welches Grundrecht gilt in Deutschland nur für Ausländerinnen/Ausländer? Das Grundrecht",
+    "options": [
+      "Schutz der Familie",
+      "Menschenwürde",
+      "Asyl",
+      "Meinungsfreiheit"
+    ],
+    "answerIndex": 2,
+    "answerText": "Asyl",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 9
+  },
+  {
+    "id": 10,
+    "text": "Was ist mit dem deutschen Grundgesetz vereinbar?",
+    "options": [
+      "die Prügelstrafe",
+      "die Folter",
+      "die Todesstrafe",
+      "die Geldstrafe"
+    ],
+    "answerIndex": 3,
+    "answerText": "die Geldstrafe",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 10
+  },
+  {
+    "id": 11,
+    "text": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+    "options": [
+      "Grundgesetz",
+      "Bundesverfassung",
+      "Gesetzbuch",
+      "Verfassungsvertrag"
+    ],
+    "answerIndex": 0,
+    "answerText": "Grundgesetz",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 11
+  },
+  {
+    "id": 12,
+    "text": "Eine Partei im Deutschen Bundestag will die Pressefreiheit abschaffen. Ist das möglich?",
+    "options": [
+      "Ja, wenn mehr als die Hälfte der Abgeordneten im Bundestag dafür sind.",
+      "Ja, aber dazu müssen zwei Drittel der Abgeordneten im Bundestag dafür sein.",
+      "Nein, denn die Pressefreiheit ist ein Grundrecht. Sie kann nicht abgeschafft werden.",
+      "Nein, denn nur der Bundesrat kann die Pressefreiheit abschaffen."
+    ],
+    "answerIndex": 2,
+    "answerText": "Nein, denn die Pressefreiheit ist ein Grundrecht. Sie kann nicht abgeschafft werden.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 12
+  },
+  {
+    "id": 13,
+    "text": "Im Parlament steht der Begriff \"Opposition\" für …",
+    "options": [
+      "die regierenden Parteien.",
+      "die Fraktion mit den meisten Abgeordneten.",
+      "alle Parteien, die bei der letzten Wahl die 5%-Hürde erreichen konnten.",
+      "alle Abgeordneten, die nicht zu der Regierungspartei/den Regierungsparteien gehören."
+    ],
+    "answerIndex": 3,
+    "answerText": "alle Abgeordneten, die nicht zu der Regierungspartei/den Regierungsparteien gehören.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 13
+  },
+   {
+    "id": 14,
+    "text": "Meinungsfreiheit in Deutschland heißt, dass ich …",
+    "options": [
+      "Passanten auf der Straße beschimpfen darf.",
+      "meine Meinung im Internet äußern kann.",
+      "Nazi-, Hamas- oder Islamischer Staat-Symbole öffentlich tragen darf.",
+      "meine Meinung nur dann äußern darf, solange ich der Regierung nicht widerspreche."
+    ],
+    "answerIndex": 1,
+    "answerText": "meine Meinung im Internet äußern kann.",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 15,
+    "text": "Was verbietet das deutsche Grundgesetz?",
+    "options": [
+      "Militärdienst",
+      "Zwangsarbeit",
+      "freie Berufswahl",
+      "Arbeit im Ausland"
+    ],
+    "answerIndex": 1,
+    "answerText": "Zwangsarbeit",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 15
+  },
+  {
+    "id": 16,
+    "text": "Wann ist die Meinungsfreiheit in Deutschland eingeschränkt?",
+    "options": [
+      "bei der öffentlichen Verbreitung falscher Behauptungen über einzelne Personen",
+      "bei Meinungsäußerungen über die Bundesregierung",
+      "bei Diskussionen über Religionen",
+      "bei Kritik am Staat"
+    ],
+    "answerIndex": 0,
+    "answerText": "bei der öffentlichen Verbreitung falscher Behauptungen über einzelne Personen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 16
+  },
+  {
+    "id": 17,
+    "text": "Die deutschen Gesetze verbieten …",
+    "options": [
+      "Meinungsfreiheit der Einwohnerinnen und Einwohner.",
+      "Petitionen der Bürgerinnen und Bürger.",
+      "Versammlungsfreiheit der Einwohnerinnen und Einwohner.",
+      "Ungleichbehandlung der Bürgerinnen und Bürger durch den Staat."
+    ],
+    "answerIndex": 3,
+    "answerText": "Ungleichbehandlung der Bürgerinnen und Bürger durch den Staat.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 17
+  },
+  {
+    "id": 18,
+    "text": "Welches Grundrecht ist in Artikel 1 des Grundgesetzes der Bundesrepublik Deutschland garantiert?",
+    "options": [
+      "die Unantastbarkeit der Menschenwürde",
+      "das Recht auf Leben",
+      "Religionsfreiheit",
+      "Meinungsfreiheit"
+    ],
+    "answerIndex": 0,
+    "answerText": "die Unantastbarkeit der Menschenwürde",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 18
+  },
+  {
+    "id": 19,
+    "text": "Was versteht man unter dem Recht der \"Freizügigkeit\" in Deutschland?",
+    "options": [
+      "Man darf sich seinen Wohnort selbst aussuchen.",
+      "Man kann seinen Beruf wechseln.",
+      "Man darf sich für eine andere Religion entscheiden.",
+      "Man darf sich in der Öffentlichkeit nur leicht bekleidet bewegen."
+    ],
+    "answerIndex": 0,
+    "answerText": "Man darf sich seinen Wohnort selbst aussuchen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 19
+  },
+  {
+    "id": 20,
+    "text": "Eine Partei in Deutschland verfolgt das Ziel, eine Diktatur zu errichten. Sie ist dann …",
+    "options": [
+      "tolerant.",
+      "rechtsstaatlich orientiert.",
+      "gesetzestreu.",
+      "verfassungswidrig."
+    ],
+    "answerIndex": 3,
+    "answerText": "verfassungswidrig.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 20
+  },
+  {
+    "id": 21,
+    "text": "Welches ist das Wappen der Bundesrepublik Deutschland?",
+    "image": "data/images/question_21.png",
+    "options": [
+      "Bild 1",
+      "Bild 2",
+      "Bild 3",
+      "Bild 4"
+    ],
+    "answerIndex": 0,
+    "answerText": "Bild 1",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 22,
+    "text": "Was für eine Staatsform hat Deutschland?",
+    "options": [
+      "Monarchie",
+      "Diktatur",
+      "Republik",
+      "Fürstentum"
+    ],
+    "answerIndex": 2,
+    "answerText": "Republik",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 21
+  },
+  {
+    "id": 23,
+    "text": "In Deutschland sind die meisten Erwerbstätigen …",
+    "options": [
+      "in kleinen Familienunternehmen beschäftigt.",
+      "ehrenamtlich für ein Bundesland tätig.",
+      "selbstständig mit einer eigenen Firma tätig.",
+      "bei einer Firma oder Behörde beschäftigt."
+    ],
+    "answerIndex": 3,
+    "answerText": "bei einer Firma oder Behörde beschäftigt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 22
+  },
+  {
+    "id": 24,
+    "text": "Wie viele Bundesländer hat die Bundesrepublik Deutschland?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answerIndex": 2,
+    "answerText": "16",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 25,
+    "text": "Was ist kein Bundesland der Bundesrepublik Deutschland?",
+    "options": [
+      "Elsass-Lothringen",
+      "Nordrhein-Westfalen",
+      "Mecklenburg-Vorpommern",
+      "Sachsen-Anhalt"
+    ],
+    "answerIndex": 0,
+    "answerText": "Elsass-Lothringen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 23
+  },
+  {
+    "id": 26,
+    "text": "Deutschland ist …",
+    "options": [
+      "eine kommunistische Republik.",
+      "ein demokratischer und sozialer Bundesstaat.",
+      "eine kapitalistische und soziale Monarchie.",
+      "ein sozialer und sozialistischer Bundesstaat."
+    ],
+    "answerIndex": 1,
+    "answerText": "ein demokratischer und sozialer Bundesstaat.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 24
+  },
+  {
+    "id": 27,
+    "text": "Deutschland ist …",
+    "options": [
+      "ein sozialistischer Staat.",
+      "ein Bundesstaat.",
+      "eine Diktatur.",
+      "eine Monarchie."
+    ],
+    "answerIndex": 1,
+    "answerText": "ein Bundesstaat.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 25
+  },
+  {
+    "id": 28,
+    "text": "Wer wählt in Deutschland die Abgeordneten zum Bundestag?",
+    "options": [
+      "das Militär",
+      "die Wirtschaft",
+      "das wahlberechtigte Volk",
+      "die Verwaltung"
+    ],
+    "answerIndex": 2,
+    "answerText": "das wahlberechtigte Volk",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 26
+  },
+  {
+    "id": 29,
+    "text": "Welches Tier ist das Wappentier der Bundesrepublik Deutschland?",
+    "options": [
+      "Löwe",
+      "Adler",
+      "Pferd"
+    ],
+    "answerIndex": 1,
+    "answerText": "Adler",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 27
+  },
+  {
+    "id": 30,
+    "text": "Was ist kein Merkmal unserer Demokratie?",
+    "options": [
+      "regelmäßige Wahlen",
+      "Pressezensur",
+      "Meinungsfreiheit",
+      "verschiedene Parteien"
+    ],
+    "answerIndex": 1,
+    "answerText": "Pressezensur",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 28
+  },
+  {
+    "id": 31,
+    "text": "Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland …",
+    "options": [
+      "Einheit.",
+      "Koalition.",
+      "Ministerium.",
+      "Fraktion."
+    ],
+    "answerIndex": 1,
+    "answerText": "Koalition.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 29
+  },
+  {
+    "id": 32,
+    "text": "Was ist keine staatliche Gewalt in Deutschland?",
+    "options": [
+      "Gesetzgebung",
+      "Regierung",
+      "Presse",
+      "Rechtsprechung"
+    ],
+    "answerIndex": 2,
+    "answerText": "Presse",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 30
+  },
+  {
+    "id": 33,
+    "text": "Welche Aussage ist richtig? In Deutschland …",
+    "options": [
+      "sind Staat und Religionsgemeinschaften voneinander getrennt.",
+      "bilden die Religionsgemeinschaften den Staat.",
+      "ist der Staat abhängig von den Religionsgemeinschaften.",
+      "bilden Staat und Religionsgemeinschaften eine Einheit."
+    ],
+    "answerIndex": 0,
+    "answerText": "sind Staat und Religionsgemeinschaften voneinander getrennt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 31
+  },
+  {
+    "id": 34,
+    "text": "Was ist Deutschland nicht?",
+    "options": [
+      "eine Demokratie",
+      "ein Rechtsstaat",
+      "eine Monarchie",
+      "ein Sozialstaat"
+    ],
+    "answerIndex": 2,
+    "answerText": "eine Monarchie",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 32
+  },
+  {
+    "id": 35,
+    "text": "Womit finanziert der deutsche Staat die Sozialversicherung?",
+    "options": [
+      "Kirchensteuer",
+      "Sozialabgaben",
+      "Spendengeldern",
+      "Vereinsbeiträgen"
+    ],
+    "answerIndex": 1,
+    "answerText": "Sozialabgaben",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 33
+  },
+  {
+    "id": 36,
+    "text": "Welche Maßnahme schafft in Deutschland soziale Sicherheit?",
+    "options": [
+      "die Krankenversicherung",
+      "die Autoversicherung",
+      "die Gebäudeversicherung",
+      "die Haftpflichtversicherung"
+    ],
+    "answerIndex": 0,
+    "answerText": "die Krankenversicherung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 34
+  },
+  {
+    "id": 37,
+    "text": "Wie werden die Regierungschefinnen/Regierungschefs der meisten Bundesländer in Deutschland genannt?",
+    "options": [
+      "Erste Ministerin/Erster Minister",
+      "Premierministerin/Premierminister",
+      "Senatorin/Senator",
+      "Ministerpräsidentin/Ministerpräsident"
+    ],
+    "answerIndex": 3,
+    "answerText": "Ministerpräsidentin/Ministerpräsident",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 38,
+    "text": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer …",
+    "options": [
+      "Staatenverbund.",
+      "Bundesstaat.",
+      "Staatenbund.",
+      "Zentralstaat."
+    ],
+    "answerIndex": 1,
+    "answerText": "Bundesstaat.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 36
+  },
+  {
+    "id": 39,
+    "text": "Was hat jedes deutsche Bundesland?",
+    "options": [
+      "eine eigene Außenministerin/einen eigenen Außenminister",
+      "eine eigene Währung",
+      "eine eigene Armee",
+      "eine eigene Regierung"
+    ],
+    "answerIndex": 3,
+    "answerText": "eine eigene Regierung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 37
+  },
+  {
+    "id": 40,
+    "text": "Mit welchen Worten beginnt die deutsche Nationalhymne?",
+    "options": [
+      "Völker, hört die Signale …",
+      "Einigkeit und Recht und Freiheit …",
+      "Freude schöner Götterfunken …",
+      "Deutschland einig Vaterland …"
+    ],
+    "answerIndex": 1,
+    "answerText": "Einigkeit und Recht und Freiheit …",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 38
+  },
+  {
+    "id": 41,
+    "text": "Warum gibt es in einer Demokratie mehr als eine Partei?",
+    "options": [
+      "weil dadurch die unterschiedlichen Meinungen der Bürgerinnen und Bürger vertreten werden",
+      "damit Bestechung in der Politik begrenzt wird",
+      "um politische Demonstrationen zu verhindern",
+      "um wirtschaftlichen Wettbewerb anzuregen"
+    ],
+    "answerIndex": 0,
+    "answerText": "weil dadurch die unterschiedlichen Meinungen der Bürgerinnen und Bürger vertreten werden",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 39
+  },
+  {
+    "id": 42,
+    "text": "Wer beschließt in Deutschland ein neues Gesetz?",
+    "options": [
+      "die Regierung",
+      "das Parlament",
+      "die Gerichte",
+      "die Polizei"
+    ],
+    "answerIndex": 1,
+    "answerText": "das Parlament",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 40
+  },
+  {
+    "id": 43,
+    "text": "Wann kann in Deutschland eine Partei verboten werden?",
+    "options": [
+      "wenn ihr Wahlkampf zu teuer ist",
+      "wenn sie gegen die Verfassung kämpft",
+      "wenn sie Kritik am Staatsoberhaupt äußert",
+      "wenn ihr Programm eine neue Richtung vorschlägt"
+    ],
+    "answerIndex": 1,
+    "answerText": "wenn sie gegen die Verfassung kämpft",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 41
+  },
+  {
+    "id": 44,
+    "text": "Wen kann man als Bürgerin/Bürger in Deutschland nicht direkt wählen?",
+    "options": [
+      "Abgeordnete des EU-Parlaments",
+      "Die Bundespräsidentin/den Bundespräsidenten",
+      "Landtagsabgeordnete",
+      "Bundestagsabgeordnete"
+    ],
+    "answerIndex": 1,
+    "answerText": "Die Bundespräsidentin/den Bundespräsidenten",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 42
+  },
+  {
+    "id": 45,
+    "text": "Zu welcher Versicherung gehört die Pflegeversicherung?",
+    "options": [
+      "Sozialversicherung",
+      "Unfallversicherung",
+      "Hausratsversicherung",
+      "Haftpflicht- und Feuerversicherung"
+    ],
+    "answerIndex": 0,
+    "answerText": "Sozialversicherung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 43
+  },
+  {
+    "id": 46,
+    "text": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört dazu?",
+    "options": [
+      "Er baut Straßen und Schulen.",
+      "Er verkauft Lebensmittel und Kleidung.",
+      "Er versorgt alle Einwohnerinnen und Einwohner kostenlos mit Zeitungen.",
+      "Er produziert Autos und Busse."
+    ],
+    "answerIndex": 0,
+    "answerText": "Er baut Straßen und Schulen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 44
+  },
+  {
+    "id": 47,
+    "text": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört nicht dazu?",
+    "options": [
+      "Er bezahlt für alle Staatsangehörigen Urlaubsreisen.",
+      "Er zahlt Kindergeld.",
+      "Er unterstützt Museen.",
+      "Er fördert Sportlerinnen und Sportler."
+    ],
+    "answerIndex": 0,
+    "answerText": "Er bezahlt für alle Staatsangehörigen Urlaubsreisen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 45
+  },
+  {
+    "id": 48,
+    "text": "Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?",
+    "options": [
+      "der Bundesrat",
+      "die Bundespräsidentin/der Bundespräsident",
+      "die Bürgerversammlung",
+      "die Regierung"
+    ],
+    "answerIndex": 2,
+    "answerText": "die Bürgerversammlung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 46
+  },
+  {
+    "id": 49,
+    "text": "Wer bestimmt in Deutschland die Schulpolitik?",
+    "options": [
+      "die Lehrer und Lehrerinnen",
+      "die Bundesländer",
+      "das Familienministerium",
+      "die Universitäten"
+    ],
+    "answerIndex": 1,
+    "answerText": "die Bundesländer",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 47
+  },
+  {
+    "id": 50,
+    "text": "Die Wirtschaftsform in Deutschland nennt man …",
+    "options": [
+      "freie Zentralwirtschaft.",
+      "soziale Marktwirtschaft.",
+      "gelenkte Zentralwirtschaft.",
+      "Planwirtschaft."
+    ],
+    "answerIndex": 1,
+    "answerText": "soziale Marktwirtschaft.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 48
+  },
+  {
+    "id": 51,
+    "text": "Zu einem demokratischen Rechtsstaat gehört es nicht, dass …",
+    "options": [
+      "Menschen sich kritisch über die Regierung äußern können.",
+      "Bürger friedlich demonstrieren gehen dürfen.",
+      "Menschen von einer Privatpolizei ohne Grund verhaftet werden.",
+      "jemand ein Verbrechen begeht und deshalb verhaftet wird."
+    ],
+    "answerIndex": 2,
+    "answerText": "Menschen von einer Privatpolizei ohne Grund verhaftet werden.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 49
+  },
+  {
+    "id": 52,
+    "text": "Was bedeutet \"Volkssouveränität\"? Alle Staatsgewalt geht vom ...",
+    "options": [
+      "Volke aus.",
+      "Bundestag aus.",
+      "preußischen König aus.",
+      "Bundesverfassungsgericht aus."
+    ],
+    "answerIndex": 0,
+    "answerText": "Volke aus.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 50
+  },
+  {
+    "id": 53,
+    "text": "Was bedeutet \"Rechtsstaat\" in Deutschland?",
+    "options": [
+      "Der Staat hat Recht.",
+      "Es gibt nur rechte Parteien.",
+      "Die Bürgerinnen und Bürger entscheiden über Gesetze.",
+      "Der Staat muss die Gesetze einhalten."
+    ],
+    "answerIndex": 3,
+    "answerText": "Der Staat muss die Gesetze einhalten.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 51
+  },
+  {
+    "id": 54,
+    "text": "Was ist keine staatliche Gewalt in Deutschland?",
+    "options": [
+      "Legislative",
+      "Judikative",
+      "Exekutive",
+      "Direktive"
+    ],
+    "answerIndex": 3,
+    "answerText": "Direktive",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 52
+  },
+  {
+    "id": 55,
+    "text": "Was zeigt dieses Bild?",
+    "image": "data/images/question_55.png",
+    "options": [
+      "den Bundestagssitz in Berlin",
+      "das Bundesverfassungsgericht in Karlsruhe",
+      "das Bundesratsgebäude in Berlin",
+      "das Bundeskanzleramt in Berlin"
+    ],
+    "answerIndex": 0,
+    "answerText": "den Bundestagssitz in Berlin",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 53
+  },
+  {
+    "id": 56,
+    "text": "Welches Amt gehört in Deutschland zur Gemeindeverwaltung?",
+    "options": [
+      "Pfarramt",
+      "Ordnungsamt",
+      "Finanzamt",
+      "Auswärtiges Amt"
+    ],
+    "answerIndex": 1,
+    "answerText": "Ordnungsamt",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 54
+  },
+  {
+    "id": 57,
+    "text": "Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?",
+    "options": [
+      "die/der älteste Abgeordnete im Parlament",
+      "die Ministerpräsidentin/der Ministerpräsident des größten Bundeslandes",
+      "eine ehemalige Bundeskanzlerin/ein ehemaliger Bundeskanzler",
+      "eine Abgeordnete/ein Abgeordneter der stärksten Fraktion"
+    ],
+    "answerIndex": 3,
+    "answerText": "eine Abgeordnete/ein Abgeordneter der stärksten Fraktion",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 58,
+    "text": "Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?",
+    "options": [
+      "die Präsidentin/der Präsident des Bundesverfassungsgerichtes",
+      "die Bundespräsidentin/der Bundespräsident",
+      "die Bundesratspräsidentin/der Bundesratspräsident",
+      "die Bundestagspräsidentin/der Bundestagspräsident"
+    ],
+    "answerIndex": 1,
+    "answerText": "die Bundespräsidentin/der Bundespräsident",
+    "category": "general",
+       "matchConfidence": 1
+  },
+  {
+    "id": 59,
+    "text": "Vor wie vielen Jahren gab es erstmals eine jüdische Gemeinde auf dem Gebiet des heutigen Deutschlands?",
+    "options": [
+      "vor etwa 300 Jahren",
+      "vor etwa 700 Jahren",
+      "vor etwa 1150 Jahren",
+      "vor etwa 1700 Jahren"
+    ],
+    "answerIndex": 3,
+    "answerText": "vor etwa 1700 Jahren",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 57
+  },
+  {
+    "id": 60,
+    "text": "In Deutschland gehören der Bundestag und der Bundesrat zur …",
+    "options": [
+      "Exekutive.",
+      "Legislative.",
+      "Direktive.",
+      "Judikative."
+    ],
+    "answerIndex": 2,
+    "answerText": "Direktive.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 52
+  },
+  {
+    "id": 61,
+    "text": "Was bedeutet \"Volkssouveränität\"?",
+    "options": [
+      "Die Königin/der König herrscht über das Volk.",
+      "Das Bundesverfassungsgericht steht über der Verfassung.",
+      "Die Interessenverbände üben die Souveränität zusammen mit der Regierung aus.",
+      "Die Staatsgewalt geht vom Volke aus."
+    ],
+    "answerIndex": 3,
+    "answerText": "Die Staatsgewalt geht vom Volke aus.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 59
+  },
+  {
+    "id": 62,
+    "text": "Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das …",
+    "options": [
+      "Kommunalwahl",
+      "Landtagswahl",
+      "Europawahl",
+      "Bundestagswahl"
+    ],
+    "answerIndex": 1,
+    "answerText": "Landtagswahl",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 60
+  },
+  {
+    "id": 63,
+    "text": "Was gehört in Deutschland nicht zur Exekutive?",
+    "options": [
+      "die Polizei",
+      "die Gerichte",
+      "das Finanzamt",
+      "die Ministerien"
+    ],
+    "answerIndex": 1,
+    "answerText": "die Gerichte",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 64,
+    "text": "Die Bundesrepublik Deutschland ist heute gegliedert in …",
+    "options": [
+      "vier Besatzungszonen.",
+      "einen Oststaat und einen Weststaat.",
+      "16 Kantone.",
+      "Bund, Länder und Kommunen."
+    ],
+    "answerIndex": 3,
+    "answerText": "Bund, Länder und Kommunen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 61
+  },
+  {
+    "id": 65,
+    "text": "Es gehört nicht zu den Aufgaben des Deutschen Bundestages, …",
+    "options": [
+      "Gesetze zu entwerfen.",
+      "die Bundesregierung zu kontrollieren.",
+      "die Bundeskanzlerin/den Bundeskanzler zu wählen.",
+      "das Bundeskabinett zu bilden."
+    ],
+    "answerIndex": 3,
+    "answerText": "das Bundeskabinett zu bilden.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 62
+  },
+  {
+    "id": 66,
+    "text": "Welche Städte haben die größten jüdischen Gemeinden in Deutschland?",
+    "options": [
+      "Berlin und München",
+      "Hamburg und Essen",
+      "Nürnberg und Stuttgart",
+      "Worms und Speyer"
+    ],
+    "answerIndex": 0,
+    "answerText": "Berlin und München",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 63
+  },
+  {
+    "id": 67,
+    "text": "Was ist in Deutschland vor allem eine Aufgabe der Bundesländer?",
+    "options": [
+      "Verteidigungspolitik",
+      "Außenpolitik",
+      "Wirtschaftspolitik",
+      "Schulpolitik"
+    ],
+    "answerIndex": 3,
+    "answerText": "Schulpolitik",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 64
+  },
+  {
+    "id": 68,
+    "text": "Warum kontrolliert der Staat in Deutschland das Schulwesen?",
+    "options": [
+      "weil es in Deutschland nur staatliche Schulen gibt",
+      "weil alle Schülerinnen und Schüler einen Schulabschluss haben müssen",
+      "weil es in den Bundesländern verschiedene Schulen gibt",
+      "weil es nach dem Grundgesetz seine Aufgabe ist"
+    ],
+    "answerIndex": 3,
+    "answerText": "weil es nach dem Grundgesetz seine Aufgabe ist",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 65
+  },
+  {
+    "id": 69,
+    "text": "Die Bundesrepublik Deutschland hat einen dreistufigen Verwaltungsaufbau. Wie heißt die unterste politische Stufe?",
+    "options": [
+      "Stadträte",
+      "Landräte",
+      "Gemeinden",
+      "Bezirksämter"
+    ],
+    "answerIndex": 2,
+    "answerText": "Gemeinden",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 66
+  },
+  {
+    "id": 70,
+    "text": "Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben der deutschen Bundespräsidentin/des deutschen Bundespräsidenten?",
+    "image": "data/images/question_70.png",
+    "options": [
+      "Sie/Er führt die Regierungsgeschäfte.",
+      "Sie/Er kontrolliert die Regierungspartei.",
+      "Sie/Er wählt die Ministerinnen/Minister aus.",
+      "Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor."
+    ],
+    "answerIndex": 3,
+    "answerText": "Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor.",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 71,
+    "text": "Wo hält sich die deutsche Bundeskanzlerin/der deutsche Bundeskanzler am häufigsten auf? Am häufigsten ist sie/er …",
+    "options": [
+      "in Bonn, weil sich dort das Bundeskanzleramt und der Bundestag befinden.",
+      "auf Schloss Meseberg, dem Gästehaus der Bundesregierung, um Staatsgäste zu empfangen.",
+      "auf Schloss Bellevue, dem Amtssitz der Bundespräsidentin/des Bundespräsidenten, um Staatsgäste zu empfangen.",
+      "in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden."
+    ],
+    "answerIndex": 3,
+    "answerText": "in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 68
+  },
+  {
+    "id": 72,
+    "text": "Wie heißt die jetzige Bundeskanzlerin/der jetzige Bundeskanzler von Deutschland?",
+    "options": [
+      "Gerhard Schröder",
+      "Angela Merkel",
+      "Ursula von der Leyen",
+      "Friedrich Merz"
+    ],
+    "answerIndex": 3,
+    "answerText": "Friedrich Merz",
+    "category": "general",
+    "matchConfidence": 1
+  },
+   {
+    "id": 73,
+    "text": "Die beiden größten Fraktionen im Deutschen Bundestag heißen zurzeit …",
+    "options": [
+      "CDU/CSU und AfD.",
+      "Die Linke und Bündnis 90/Die Grünen.",
+      "Bündnis 90/Die Grünen und SPD.",
+      "Die Linke und CDU/CSU."
+    ],
+    "answerIndex": 0,
+    "answerText": "CDU/CSU und AfD.",
+    "category": "general",
+    "matchConfidence": 1
+  },
+
+  {
+    "id": 74,
+    "text": "Wie heißt das Parlament für ganz Deutschland?",
+    "options": [
+      "Bundesversammlung",
+      "Volkskammer",
+      "Bundestag",
+      "Bundesgerichtshof"
+    ],
+    "answerIndex": 2,
+    "answerText": "Bundestag",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 71
+  },
+  {
+    "id": 75,
+    "text": "Wie heißt Deutschlands heutiges Staatsoberhaupt?",
+    "options": [
+      "Frank-Walter Steinmeier",
+      "Bärbel Bas",
+      "Bodo Ramelow",
+      "Joachim Gauck"
+    ],
+    "answerIndex": 0,
+    "answerText": "Frank-Walter Steinmeier",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 72
+  },
+  {
+    "id": 76,
+    "text": "Was bedeutet die Abkürzung CDU in Deutschland?",
+    "options": [
+      "Christliche Deutsche Union",
+      "Club Deutscher Unternehmer",
+      "Christlicher Deutscher Umweltschutz",
+      "Christlich Demokratische Union"
+    ],
+    "answerIndex": 3,
+    "answerText": "Christlich Demokratische Union",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 73
+  },
+  {
+    "id": 77,
+    "text": "Was ist die Bundeswehr?",
+    "options": [
+      "die deutsche Polizei",
+      "ein deutscher Hafen",
+      "eine deutsche Bürgerinitiative",
+      "die deutsche Armee"
+    ],
+    "answerIndex": 3,
+    "answerText": "die deutsche Armee",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 74
+  },
+  {
+    "id": 78,
+    "text": "Was bedeutet die Abkürzung SPD?",
+    "options": [
+      "Sozialistische Partei Deutschlands",
+      "Sozialpolitische Partei Deutschlands",
+      "Sozialdemokratische Partei Deutschlands",
+      "Sozialgerechte Partei Deutschlands"
+    ],
+    "answerIndex": 2,
+    "answerText": "Sozialdemokratische Partei Deutschlands",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 75
+  },
+  {
+    "id": 79,
+    "text": "Was bedeutet die Abkürzung FDP in Deutschland?",
+    "options": [
+      "Friedliche Demonstrative Partei",
+      "Freie Deutschland Partei",
+      "Führende Demokratische Partei",
+      "Freie Demokratische Partei"
+    ],
+    "answerIndex": 3,
+    "answerText": "Freie Demokratische Partei",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 76
+  },
+  {
+    "id": 80,
+    "text": "Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetzes?",
+    "options": [
+      "Oberlandesgericht",
+      "Amtsgericht",
+      "Bundesverfassungsgericht",
+      "Verwaltungsgericht"
+    ],
+    "answerIndex": 2,
+    "answerText": "Bundesverfassungsgericht",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 77
+  },
+  {
+    "id": 81,
+    "text": "Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?",
+    "options": [
+      "der Bundesrat",
+      "die Bundesversammlung",
+      "das Volk",
+      "der Bundestag"
+    ],
+    "answerIndex": 3,
+    "answerText": "der Bundestag",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 78
+  },
+  {
+    "id": 82,
+    "text": "Wer leitet das deutsche Bundeskabinett?",
+    "options": [
+      "die Bundestagspräsidentin/der Bundestagspräsident",
+      "die Bundespräsidentin/der Bundespräsident",
+      "die Bundesratspräsidentin/der Bundesratspräsident",
+      "die Bundeskanzlerin/der Bundeskanzler"
+    ],
+    "answerIndex": 3,
+    "answerText": "der Bundeskanzler / die Bundeskanzlerin",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 83,
+    "text": "Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?",
+    "options": [
+      "das Volk",
+      "die Bundesversammlung",
+      "der Bundestag",
+      "die Bundesregierung"
+    ],
+    "answerIndex": 2,
+    "answerText": "der Bundestag",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 80
+  },
+  {
+    "id": 84,
+    "text": "Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er …",
+    "options": [
+      "regiert das Land.",
+      "entwirft die Gesetze.",
+      "repräsentiert das Land.",
+      "überwacht die Einhaltung der Gesetze."
+    ],
+    "answerIndex": 2,
+    "answerText": "repräsentiert das Land.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 81
+  },
+  {
+    "id": 85,
+    "text": "Wer bildet den deutschen Bundesrat?",
+    "options": [
+      "die Abgeordneten des Bundestages",
+      "die Ministerinnen und Minister der Bundesregierung",
+      "die Regierungsvertreter der Bundesländer",
+      "die Parteimitglieder"
+    ],
+    "answerIndex": 2,
+    "answerText": "die Regierungsvertreter der Bundesländer",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 82
+  },
+  {
+    "id": 86,
+    "text": "Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?",
+    "options": [
+      "die Bundesversammlung",
+      "der Bundesrat",
+      "das Bundesparlament",
+      "das Bundesverfassungsgericht"
+    ],
+    "answerIndex": 0,
+    "answerText": "die Bundesversammlung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 83
+  },
+  {
+    "id": 87,
+    "text": "Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?",
+    "options": [
+      "die Bundeskanzlerin/der Bundeskanzler",
+      "die Bundespräsidentin/der Bundespräsident",
+      "die Bundesratspräsidentin/der Bundesratspräsident",
+      "die Bundestagspräsidentin/der Bundestagspräsident"
+    ],
+    "answerIndex": 1,
+    "answerText":  "die Bundespräsidentin/der Bundespräsident",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 88,
+    "text": "Die parlamentarische Opposition im Deutschen Bundestag …",
+    "options": [
+      "kontrolliert die Regierung.",
+      "entscheidet, wer Bundesministerin/Bundesminister wird.",
+      "bestimmt, wer im Bundesrat sitzt.",
+      "schlägt die Regierungschefinnen/Regierungschefs der Länder vor."
+    ],
+    "answerIndex": 0,
+    "answerText": "kontrolliert die Regierung.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 85
+  },
+  {
+    "id": 89,
+    "text": "Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament?",
+    "options": [
+      "Verband",
+      "Ältestenrat",
+      "Fraktion",
+      "Opposition"
+    ],
+    "answerIndex": 2,
+    "answerText": "Fraktion",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 86
+  },
+  {
+    "id": 90,
+    "text": "Die deutschen Bundesländer wirken an der Gesetzgebung des Bundes mit durch …",
+    "options": [
+      "den Bundesrat.",
+      "die Bundesversammlung.",
+      "den Bundestag.",
+      "die Bundesregierung."
+    ],
+    "answerIndex": 0,
+    "answerText": "den Bundesrat.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 87
+  },
+  {
+    "id": 91,
+    "text": "In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird …",
+    "options": [
+      "schwieriger, wenn sich dadurch die Mehrheit im Bundestag ändert.",
+      "leichter, wenn dadurch neue Parteien in den Bundesrat kommen.",
+      "schwieriger, wenn dadurch die Mehrheit im Bundesrat verändert wird.",
+      "leichter, wenn es sich um ein reiches Bundesland handelt."
+    ],
+    "answerIndex": 2,
+    "answerText": "schwieriger, wenn dadurch die Mehrheit im Bundesrat verändert wird.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 88
+  },
+  {
+    "id": 92,
+    "text": "Was bedeutet die Abkürzung CSU in Deutschland?",
+    "options": [
+      "Christlich Sichere Union",
+      "Christlich Süddeutsche Union",
+      "Christlich Sozialer Unternehmerverband",
+      "Christlich Soziale Union"
+    ],
+    "answerIndex": 3,
+    "answerText": "Christlich Soziale Union",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 89
+  },
+  {
+    "id": 93,
+    "text": "Je mehr \"Zweitstimmen\" eine Partei bei einer Bundestagswahl bekommt, desto …",
+    "options": [
+      "weniger Erststimmen kann sie haben.",
+      "mehr Direktkandidaten der Partei ziehen ins Parlament ein.",
+      "größer ist das Risiko, eine Koalition bilden zu müssen.",
+      "mehr Sitze erhält die Partei im Parlament."
+    ],
+    "answerIndex": 3,
+    "answerText": "mehr Sitze erhält die Partei im Parlament.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 90
+  },
+   {
+    "id": 94,
+    "text": "Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen?",
+    "options": [
+      "16",
+      "18",
+      "21",
+      "23"
+    ],
+    "answerIndex": 1,
+    "answerText": "18",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 95,
+    "text": "Was gilt für die meisten Kinder in Deutschland?",
+    "options": [
+      "Wahlpflicht",
+      "Schulpflicht",
+      "Schweigepflicht",
+      "Religionspflicht"
+    ],
+    "answerIndex": 1,
+    "answerText": "Schulpflicht",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 91
+  },
+  {
+    "id": 96,
+    "text": "Wie kann jemand, der den Holocaust leugnet, bestraft werden?",
+    "options": [
+      "Kürzung sozialer Leistungen",
+      "bis zu 100 Sozialstunden",
+      "gar nicht, Holocaustleugnung ist erlaubt",
+      "mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe"
+    ],
+    "answerIndex": 3,
+    "answerText": "mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 92
+  },
+  {
+    "id": 97,
+    "text": "Was bezahlt man in Deutschland automatisch, wenn man fest angestellt ist?",
+    "options": [
+      "Sozialversicherung",
+      "Sozialhilfe",
+      "Kindergeld",
+      "Wohngeld"
+    ],
+    "answerIndex": 0,
+    "answerText": "Sozialversicherung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 93
+  },
+  {
+    "id": 98,
+    "text": "Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …",
+    "options": [
+      "dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen.",
+      "kann die Regierung ihre Mehrheit verlieren.",
+      "muss die Bundespräsidentin/der Bundespräsident zuvor ihr/sein Einverständnis geben.",
+      "dürfen die Wählerinnen/Wähler dieser Abgeordneten noch einmal wählen."
+    ],
+    "answerIndex": 1,
+    "answerText": "kann die Regierung ihre Mehrheit verlieren.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 94
+  },
+  {
+    "id": 99,
+    "text": "Wer bezahlt in Deutschland die Sozialversicherungen?",
+    "options": [
+      "Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer",
+      "nur Arbeitnehmerinnen/Arbeitnehmer",
+      "alle Staatsangehörigen",
+      "nur Arbeitgeberinnen/Arbeitgeber"
+    ],
+    "answerIndex": 0,
+    "answerText": "Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 100,
+    "text": "Was gehört nicht zur gesetzlichen Sozialversicherung?",
+    "options": [
+      "die Lebensversicherung",
+      "die gesetzliche Rentenversicherung",
+      "die Arbeitslosenversicherung",
+      "die Pflegeversicherung"
+    ],
+    "answerIndex": 0,
+    "answerText": "die Lebensversicherung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 96
+  },
+  {
+    "id": 101,
+    "text": "Gewerkschaften sind Interessenverbände der …",
+    "options": [
+      "Jugendlichen.",
+      "Arbeitnehmerinnen und Arbeitnehmer.",
+      "Rentnerinnen und Rentner.",
+      "Arbeitgeberinnen und Arbeitgeber."
+    ],
+    "answerIndex": 1,
+    "answerText": "Arbeitnehmerinnen und Arbeitnehmer.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 97
+  },
+  {
+    "id": 102,
+    "text": "Womit kann man in der Bundesrepublik Deutschland geehrt werden, wenn man auf politischem, wirtschaftlichem, kulturellem, geistigem oder sozialem Gebiet eine besondere Leistung erbracht hat? Mit dem …",
+    "options": [
+      "Bundesverdienstkreuz",
+      "Bundesadler",
+      "Vaterländischen Verdienstorden",
+      "Ehrentitel \"Held der Deutschen Demokratischen Republik\""
+    ],
+    "answerIndex": 0,
+    "answerText": "Bundesverdienstkreuz",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 98
+  },
+  {
+    "id": 103,
+    "text": "Was wird in Deutschland als \"Ampelkoalition\" bezeichnet? Die Zusammenarbeit …",
+    "options": [
+      "der Bundestagsfraktionen von CDU und CSU",
+      "von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung",
+      "von CSU, Die LINKE und Bündnis 90/Die Grünen in einer Regierung",
+      "der Bundestagsfraktionen von CDU und SPD"
+    ],
+    "answerIndex": 1,
+    "answerText": "von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 99
+  },
+  {
+    "id": 104,
+    "text": "Eine Frau in Deutschland verliert ihre Arbeit. Was darf nicht der Grund für diese Entlassung",
+    "options": [
+      "Die Frau ist lange krank und arbeitsunfähig.",
+      "Die Frau kam oft zu spät zur Arbeit.",
+      "Die Frau erledigt private Sachen während der Arbeitszeit.",
+      "Die Frau bekommt ein Kind und ihr Chef weiß das."
+    ],
+    "answerIndex": 3,
+    "answerText": "Die Frau bekommt ein Kind und ihr Chef weiß das.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 100
+  },
+  {
+    "id": 105,
+    "text": "Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern in Deutschland?",
+    "options": [
+      "Sie helfen alten Menschen bei der Stimmabgabe in der Wahlkabine.",
+      "Sie schreiben die Wahlbenachrichtigungen vor der Wahl.",
+      "Sie geben Zwischenergebnisse an die Medien weiter.",
+      "Sie zählen die Stimmen nach dem Ende der Wahl."
+    ],
+    "answerIndex": 3,
+    "answerText": "Sie zählen die Stimmen nach dem Ende der Wahl.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 101
+  },
+  {
+    "id": 106,
+    "text": "In Deutschland helfen ehrenamtliche Wahlhelferinnen und Wahlhelfer bei den Wahlen. Was",
+    "options": [
+      "Sie helfen Kindern und alten Menschen beim Wählen.",
+      "Sie schreiben Karten und Briefe mit der Angabe des Wahllokals.",
+      "Sie geben Zwischenergebnisse an Journalisten weiter.",
+      "Sie zählen die Stimmen nach dem Ende der Wahl."
+    ],
+    "answerIndex": 3,
+    "answerText": "Sie zählen die Stimmen nach dem Ende der Wahl.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 102
+  },
+  {
+    "id": 107,
+    "text": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
+    "options": [
+      "2 Jahre",
+      "4 Jahre",
+      "6 Jahre",
+      "8 Jahre"
+    ],
+    "answerIndex": 1,
+    "answerText": "4 Jahre",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 103
+  },
+  {
+    "id": 108,
+    "text": "Bei einer Bundestagswahl in Deutschland darf jede/jeder wählen, die/der …",
+    "options": [
+      "in der Bundesrepublik Deutschland wohnt und wählen möchte.",
+      "Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.",
+      "seit mindestens 3 Jahren in der Bundesrepublik Deutschland lebt.",
+      "Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist."
+    ],
+    "answerIndex": 1,
+    "answerText": "Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 104
+  },
+  {
+    "id": 109,
+    "text": "Wie oft gibt es normalerweise Bundestagswahlen in Deutschland?",
+    "options": [
+      "alle drei Jahre",
+      "alle vier Jahre",
+      "alle fünf Jahre",
+      "alle sechs Jahre"
+    ],
+    "answerIndex": 1,
+    "answerText": "alle vier Jahre",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 105
+  },
+  {
+    "id": 110,
+    "text": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
+    "options": [
+      "2 Jahre",
+      "3 Jahre",
+      "4 Jahre",
+      "5 Jahre"
+    ],
+    "answerIndex": 2,
+    "answerText": "4 Jahre",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 106
+  },
+  {
+    "id": 111,
+    "text": "Welche Handlungen mit Bezug auf den Staat Israel sind in Deutschland verboten?",
+    "options": [
+      "die Politik Israels öffentlich kritisieren",
+      "das Aufhängen einer israelischen Flagge auf dem Privatgrundstück",
+      "eine Diskussion über die Politik Israels",
+      "der öffentliche Aufruf zur Vernichtung Israels"
+    ],
+    "answerIndex": 3,
+    "answerText": "der öffentliche Aufruf zur Vernichtung Israels",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 107
+  },
+  {
+    "id": 112,
+    "text": "Die Wahlen in Deutschland sind …",
+    "options": [
+      "speziell.",
+      "geheim.",
+      "berufsbezogen.",
+      "geschlechtsabhängig."
+    ],
+    "answerIndex": 1,
+    "answerText": "geheim.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 108
+  },
+  {
+    "id": 113,
+    "text": "Wahlen in Deutschland gewinnt die Partei, die …",
+    "options": [
+      "die meisten Stimmen bekommt.",
+      "die meisten Männer mehrheitlich gewählt haben.",
+      "die meisten Stimmen bei den Arbeiterinnen/Arbeitern bekommen hat.",
+      "die meisten Erststimmen für ihre Kanzlerkandidatin/ihren Kanzlerkandidaten erhalten hat."
+    ],
+    "answerIndex": 0,
+    "answerText": "die meisten Stimmen bekommt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 109
+  },
+  {
+    "id": 114,
+    "text": "An demokratischen Wahlen in Deutschland teilzunehmen ist …",
+    "options": [
+      "eine Pflicht.",
+      "ein Recht.",
+      "ein Zwang.",
+      "eine Last."
+    ],
+    "answerIndex": 1,
+    "answerText": "ein Recht.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 110
+  },
+  {
+    "id": 115,
+    "text": "Was bedeutet \"aktives Wahlrecht\" in Deutschland?",
+    "options": [
+      "Man kann gewählt werden.",
+      "Man muss wählen gehen.",
+      "Man kann wählen.",
+      "Man muss zur Auszählung der Stimmen gehen."
+    ],
+    "answerIndex": 2,
+    "answerText": "Man kann wählen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 111
+  },
+  {
+    "id": 116,
+    "text": "Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen, heißt das …",
+    "options": [
+      "aktive Wahlkampagne.",
+      "aktives Wahlverfahren.",
+      "aktiver Wahlkampf.",
+      "aktives Wahlrecht."
+    ],
+    "answerIndex": 3,
+    "answerText": "aktives Wahlrecht.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 112
+  },
+   {
+    "id": 117,
+    "text": "Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden?",
+    "options": [
+      "3%",
+      "4%",
+      "5%",
+      "6%"
+    ],
+    "answerIndex": 2,
+    "answerText": "5%",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 118,
+    "text": "Wer darf bei den rund 40 jüdischen Makkabi-Sportvereinen Mitglied werden?",
+    "options": [
+      "nur Deutsche",
+      "nur Israelis",
+      "nur religiöse Menschen",
+      "alle Menschen"
+    ],
+    "answerIndex": 3,
+    "answerText": "alle Menschen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 113
+  },
+  {
+    "id": 119,
+    "text": "Wahlen in Deutschland sind frei. Was bedeutet das?",
+    "options": [
+      "Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen.",
+      "Wenn ich wählen gehen möchte, muss meine Arbeitgeberin/mein Arbeitgeber mir frei geben.",
+      "Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte.",
+      "Ich kann frei entscheiden, wo ich wählen gehen möchte."
+    ],
+    "answerIndex": 2,
+    "answerText": "Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 114
+  },
+  {
+    "id": 120,
+    "text": "Das Wahlsystem in Deutschland ist ein …",
+    "options": [
+      "Zensuswahlrecht.",
+      "Dreiklassenwahlrecht.",
+      "Mehrheits- und Verhältniswahlrecht.",
+      "allgemeines Männerwahlrecht."
+    ],
+    "answerIndex": 2,
+    "answerText": "Mehrheits- und Verhältniswahlrecht.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 115
+  },
+  {
+    "id": 121,
+    "text": "Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt …",
+    "options": [
+      "5%-Hürde.",
+      "Zulassungsgrenze.",
+      "Basiswert.",
+      "Richtlinie."
+    ],
+    "answerIndex": 0,
+    "answerText": "5%-Hürde.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 116
+  },
+  {
+    "id": 122,
+    "text": "Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind …",
+    "options": [
+      "frei, gleich, geheim.",
+      "offen, sicher, frei.",
+      "geschlossen, gleich, sicher.",
+      "sicher, offen, freiwillig."
+    ],
+    "answerIndex": 0,
+    "answerText": "frei, gleich, geheim.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 117
+  },
+  {
+    "id": 123,
+    "text": "Was ist in Deutschland die \"5%-Hürde\"?",
+    "options": [
+      "Abstimmungsregelung im Bundestag für kleine Parteien",
+      "Anwesenheitskontrolle im Bundestag für Abstimmungen",
+      "Mindestanteil an Wählerstimmen, um ins Parlament zu kommen",
+      "Anwesenheitskontrolle im Bundesrat für Abstimmungen"
+    ],
+    "answerIndex": 2,
+    "answerText": "Mindestanteil an Wählerstimmen, um ins Parlament zu kommen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 118
+  },
+  {
+    "id": 124,
+    "text": "Die Bundestagswahl in Deutschland ist die Wahl …",
+    "options": [
+      "der Bundeskanzlerin/des Bundeskanzlers.",
+      "der Parlamente der Länder.",
+      "des Parlaments für Deutschland.",
+      "der Bundespräsidentin/des Bundespräsidenten."
+    ],
+    "answerIndex": 2,
+    "answerText":  "des Parlaments für Deutschland.",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 125,
+    "text": "In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, …",
+    "options": [
+      "die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben.",
+      "nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen.",
+      "im Land bestehende Gesetze beizubehalten.",
+      "den Armen mehr Macht zu geben."
+    ],
+    "answerIndex": 1,
+    "answerText": "nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 120
+  },
+  {
+    "id": 126,
+    "text": "Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?",
+    "options": [
+      "eine Wahlbenachrichtigung von der Gemeinde",
+      "eine Wahlerlaubnis von der Bundespräsidentin/von dem Bundespräsidenten",
+      "eine Benachrichtigung von der Bundesversammlung",
+      "eine Benachrichtigung vom Pfarramt"
+    ],
+    "answerIndex": 0,
+    "answerText": "eine Wahlbenachrichtigung von der Gemeinde",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 121
+  },
+  {
+    "id": 127,
+    "text": "Warum gibt es die 5%-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …",
+    "options": [
+      "die Programme von vielen kleinen Parteien viele Gemeinsamkeiten haben.",
+      "die Bürgerinnen und Bürger bei vielen kleinen Parteien die Orientierung verlieren können.",
+      "viele kleine Parteien die Regierungsbildung erschweren.",
+      "die kleinen Parteien nicht so viel Geld haben, um die Politikerinnen und Politiker zu bezahlen."
+    ],
+    "answerIndex": 2,
+    "answerText": "viele kleine Parteien die Regierungsbildung erschweren.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 122
+  },
+  {
+    "id": 128,
+    "text": "Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …",
+    "options": [
+      "Abgeordnete.",
+      "Kanzlerinnen/Kanzler.",
+      "Botschafterinnen/Botschafter.",
+      "Ministerpräsidentinnen/Ministerpräsidenten."
+    ],
+    "answerIndex": 0,
+    "answerText": "Abgeordnete.",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 129,
+    "text": "Vom Volk gewählt wird in Deutschland …",
+    "options": [
+      "die Bundeskanzlerin/der Bundeskanzler.",
+      "die Ministerpräsidentin/der Ministerpräsident eines Bundeslandes.",
+      "der Bundestag.",
+      "die Bundespräsidentin/der Bundespräsident."
+    ],
+    "answerIndex": 2,
+    "answerText": "der Bundestag.",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 130,
+    "text": "Welcher Stimmzettel wäre bei einer Bundestagswahl gültig?",
+    "image":"data/images/question_130.png",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 0,
+    "answerText": "1",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 131,
+    "text": "In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …",
+    "options": [
+      "die Leiterin/der Leiter einer Schule.",
+      "die Chefin/der Chef einer Bank.",
+      "das Oberhaupt einer Gemeinde",
+      "die/der Vorsitzende einer Partei."
+    ],
+    "answerIndex": 2,
+    "answerText": "das Oberhaupt einer Gemeinde",
+    "category": "general",
+      "matchConfidence": 1
+  },
+  {
+    "id": 132,
+    "text": "Viele Menschen in Deutschland arbeiten in ihrer Freizeit ehrenamtlich. Was bedeutet das?",
+    "options": [
+      "Sie arbeiten als Soldatinnen/Soldaten.",
+      "Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden.",
+      "Sie arbeiten in der Bundesregierung.",
+      "Sie arbeiten in einem Krankenhaus und verdienen dabei Geld."
+    ],
+    "answerIndex": 1,
+    "answerText": "Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden.",
+    "category": "general",
+    "matchConfidence":1,
+    "matchedWebQuestionId": 126
+  },
+  {
+    "id": 133,
+    "text": "Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt?",
+    "options": [
+      "Der Ehemann wählt für seine Frau mit.",
+      "Man kann durch Briefwahl seine Stimme abgeben.",
+      "Man kann am Wahltag telefonisch seine Stimme abgeben.",
+      "Kinder ab dem Alter von 14 Jahren dürfen wählen."
+    ],
+    "answerIndex": 1,
+    "answerText": "Man kann durch Briefwahl seine Stimme abgeben.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 127
+  },
+  {
+    "id": 134,
+    "text": "Man will die Buslinie abschaffen, mit der Sie immer zur Arbeit fahren. Was können Sie machen, um die Buslinie zu erhalten?",
+    "options": [
+      "Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.",
+      "Ich werde Mitglied in einem Sportverein und trainiere Radfahren.",
+      "Ich wende mich an das Finanzamt, weil ich als Steuerzahlerin/Steuerzahler ein Recht auf die Buslinie habe.",
+      "Ich schreibe einen Brief an das Forstamt der Gemeinde."
+    ],
+    "answerIndex": 0,
+    "answerText": "Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 128
+  },
+  {
+    "id": 135,
+    "text": "Wen vertreten die Gewerkschaften in Deutschland?",
+    "options": [
+      "große Unternehmen",
+      "kleine Unternehmen",
+      "Selbstständige",
+      "Arbeitnehmerinnen und Arbeitnehmer"
+    ],
+    "answerIndex": 3,
+    "answerText": "Arbeitnehmerinnen und Arbeitnehmer",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 129
+  },
+  {
+    "id": 136,
+    "text": "Sie gehen in Deutschland zum Arbeitsgericht bei …",
+    "options": [
+      "falscher Nebenkostenabrechnung.",
+      "ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef.",
+      "Problemen mit den Nachbarinnen/Nachbarn.",
+      "Schwierigkeiten nach einem Verkehrsunfall."
+    ],
+    "answerIndex": 1,
+    "answerText": "ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 130
+  },
+  {
+    "id": 137,
+    "text": "Welches Gericht ist in Deutschland bei Konflikten in der Arbeitswelt zuständig?",
+    "options": [
+      "das Familiengericht",
+      "das Strafgericht",
+      "das Arbeitsgericht",
+      "das Amtsgericht"
+    ],
+    "answerIndex": 2,
+    "answerText": "das Arbeitsgericht",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 131
+  },
+  {
+    "id": 138,
+    "text": "Was kann ich in Deutschland machen, wenn mir meine Arbeitgeberin/mein Arbeitgeber zu Unrecht gekündigt hat?",
+    "options": [
+      "weiterarbeiten und freundlich zur Chefin/zum Chef sein",
+      "ein Mahnverfahren gegen die Arbeitgeberin/den Arbeitgeber führen",
+      "Kündigungsschutzklage erheben",
+      "die Arbeitgeberin/den Arbeitgeber bei der Polizei anzeigen"
+    ],
+    "answerIndex": 0,
+    "answerText": "Kündigungsschutzklage erheben",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 139,
+    "text": "Wann kommt es in Deutschland zu einem Prozess vor Gericht? Wenn jemand …",
+    "options": [
+      "zu einer anderen Religion übertritt.",
+      "eine Straftat begangen hat und angeklagt wird.",
+      "eine andere Meinung als die der Regierung vertritt.",
+      "sein Auto falsch geparkt hat und es abgeschleppt wird."
+    ],
+    "answerIndex": 1,
+    "answerText": "eine Straftat begangen hat und angeklagt wird.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 133
+  },
+  {
+    "id": 140,
+    "text": "Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …",
+    "options": [
+      "entscheidet mit Richterinnen/Richtern über Schuld und Strafe.",
+      "gibt Bürgerinnen/Bürgern rechtlichen Rat.",
+      "stellt Urkunden aus.",
+      "verteidigt die Angeklagte/den Angeklagten."
+    ],
+    "answerIndex": 0,
+    "answerText": "entscheidet mit Richterinnen/Richtern über Schuld und Strafe.",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 141,
+    "text": "Wer berät in Deutschland Personen bei Rechtsfragen und vertritt sie vor Gericht?",
+    "options": [
+      "eine Rechtsanwältin/ein Rechtsanwalt",
+      "eine Richterin/ein Richter",
+      "eine Schöffin/ein Schöffe",
+      "eine Staatsanwältin/ein Staatsanwalt"
+    ],
+    "answerIndex": 0,
+    "answerText": "eine Rechtsanwältin/ein Rechtsanwalt",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 142,
+    "text": "Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …",
+    "options": [
+      "vertritt Bürgerinnen und Bürger vor einem Gericht.",
+      "arbeitet an einem Gericht und spricht Urteile.",
+      "ändert Gesetze.",
+      "betreut Jugendliche vor Gericht."
+    ],
+    "answerIndex": 1,
+    "answerText": "arbeitet an einem Gericht und spricht Urteile.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 136
+  },
+  {
+    "id": 143,
+    "text": "Eine Richterin/ein Richter in Deutschland gehört zur …",
+    "options": [
+      "Judikative.",
+      "Exekutive.",
+      "Operative.",
+      "Legislative."
+    ],
+    "answerIndex": 0,
+    "answerText": "Judikative.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 137
+  },
+  {
+    "id": 144,
+    "text": "Eine Richterin/ein Richter gehört in Deutschland zur …",
+    "options": [
+      "vollziehenden Gewalt.",
+      "rechtsprechenden Gewalt.",
+      "planenden Gewalt.",
+      "gesetzgebenden Gewalt."
+    ],
+    "answerIndex": 1,
+    "answerText": "rechtsprechenden Gewalt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 138
+  },
+  {
+    "id": 145,
+    "text": "In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet eine Richterin/ein Richter? Für die …",
+    "options": [
+      "Judikative",
+      "Exekutive",
+      "Presse",
+      "Legislative"
+    ],
+    "answerIndex": 0,
+    "answerText": "Judikative",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 139
+  },
+  {
+    "id": 146,
+    "text": "Wie nennt man in Deutschland ein Verfahren vor einem Gericht?",
+    "options": [
+      "Programm",
+      "Prozedur",
+      "Protokoll",
+      "Prozess"
+    ],
+    "answerIndex": 3,
+    "answerText": "Prozess",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 140
+  },
+  {
+    "id": 147,
+    "text": "Was ist die Arbeit einer Richterin/eines Richters in Deutschland?",
+    "options": [
+      "Deutschland regieren",
+      "Recht sprechen",
+      "Pläne erstellen",
+      "Gesetze erlassen"
+    ],
+    "answerIndex": 1,
+    "answerText": "Recht sprechen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 141
+  },
+  {
+    "id": 148,
+    "text": "Was ist eine Aufgabe der Polizei in Deutschland?",
+    "options": [
+      "das Land zu verteidigen",
+      "die Bürgerinnen und Bürger abzuhören",
+      "die Gesetze zu beschließen",
+      "die Einhaltung von Gesetzen zu überwachen"
+    ],
+    "answerIndex": 3,
+    "answerText": "die Einhaltung von Gesetzen zu überwachen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 142
+  },
+  {
+    "id": 149,
+    "text": "Was ist ein Beispiel für antisemitisches Verhalten?",
+    "options": [
+      "ein jüdisches Fest besuchen",
+      "die israelische Regierung kritisieren",
+      "den Holocaust leugnen",
+      "gegen Juden Fußball spielen."
+    ],
+    "answerIndex": 2,
+    "answerText": "den Holocaust leugnen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 143
+  },
+  {
+    "id": 150,
+    "text": "Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …",
+    "options": [
+      "die Stellvertreterin/der Stellvertreter des Stadtoberhaupts.",
+      "eine ehrenamtliche Richterin/ein ehrenamtlicher Richter.",
+      "ein Mitglied eines Gemeinderats.",
+      "eine Person, die Jura studiert hat."
+    ],
+    "answerIndex": 1,
+    "answerText": "eine ehrenamtliche Richterin/ein ehrenamtlicher Richter.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 144
+  },
+  {
+    "id": 151,
+    "text": "Wer baute die Mauer in Berlin?",
+    "options": [
+      "Großbritannien",
+      "die DDR",
+      "die Bundesrepublik Deutschland",
+      "die USA"
+    ],
+    "answerIndex": 1,
+    "answerText": "die DDR",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 145
+  },
+  {
+    "id": 152,
+    "text": "Wann waren die Nationalsozialisten mit Adolf Hitler in Deutschland an der Macht?",
+    "options": [
+      "1918 bis 1923",
+      "1932 bis 1950",
+      "1933 bis 1945",
+      "1945 bis 1989"
+    ],
+    "answerIndex": 2,
+    "answerText": "1933 bis 1945",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 146
+  },
+  {
+    "id": 153,
+    "text": "Was war am 8. Mai 1945?",
+    "options": [
+      "Tod Adolf Hitlers",
+      "Beginn des Berliner Mauerbaus",
+      "Wahl von Konrad Adenauer zum Bundeskanzler",
+      "Ende des Zweiten Weltkriegs in Europa"
+    ],
+    "answerIndex": 3,
+    "answerText": "Ende des Zweiten Weltkriegs in Europa",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 147
+  },
+  {
+    "id": 154,
+    "text": "Wann war der Zweite Weltkrieg zu Ende?",
+    "options": [
+      "1933",
+      "1945",
+      "1949",
+      "1961"
+    ],
+    "answerIndex": 1,
+    "answerText": "1945",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 148
+  },
+  {
+    "id": 155,
+    "text": "Wann waren die Nationalsozialisten in Deutschland an der Macht?",
+    "options": [
+      "1888 bis 1918",
+      "1921 bis 1934",
+      "1933 bis 1945",
+      "1949 bis 1963"
+    ],
+    "answerIndex": 2,
+    "answerText": "1933 bis 1945",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 149
+  },
+  {
+    "id": 156,
+    "text": "In welchem Jahr wurde Hitler Reichskanzler?",
+    "options": [
+      "1923",
+      "1927",
+      "1933",
+      "1936"
+    ],
+    "answerIndex": 2,
+    "answerText": "1933",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 150
+  },
+  {
+    "id": 157,
+    "text": "Die Nationalsozialisten mit Adolf Hitler errichteten 1933 in Deutschland …",
+    "options": [
+      "eine Diktatur.",
+      "einen demokratischen Staat.",
+      "eine Monarchie.",
+      "ein Fürstentum."
+    ],
+    "answerIndex": 0,
+    "answerText": "eine Diktatur.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 151
+  },
+  {
+    "id": 158,
+    "text": "Das \"Dritte Reich\" war eine …",
+    "options": [
+      "Diktatur.",
+      "Demokratie.",
+      "Monarchie.",
+      "Räterepublik."
+    ],
+    "answerIndex": 0,
+    "answerText": "Diktatur.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 152
+  },
+  {
+    "id": 159,
+    "text": "Was gab es in Deutschland nicht während der Zeit des Nationalsozialismus?",
+    "options": [
+      "freie Wahlen",
+      "Pressezensur",
+      "willkürliche Verhaftungen",
+      "Verfolgung von Juden"
+    ],
+    "answerIndex": 0,
+    "answerText": "freie Wahlen",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 160,
+    "text": "Welcher Krieg dauerte von 1939 bis 1945?",
+    "options": [
+      "der Erste Weltkrieg",
+      "der Zweite Weltkrieg",
+      "der Vietnamkrieg",
+      "der Golfkrieg"
+    ],
+    "answerIndex": 1,
+    "answerText": "der Zweite Weltkrieg",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 161,
+    "text": "Was kennzeichnete den NS-Staat? Eine Politik …",
+    "options": [
+      "des staatlichen Rassismus",
+      "der Meinungsfreiheit",
+      "der allgemeinen Religionsfreiheit",
+      "der Entwicklung der Demokratie"
+    ],
+    "answerIndex": 0,
+    "answerText": "des staatlichen Rassismus",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 153
+  },
+  {
+    "id": 162,
+    "text": "Claus Schenk Graf von Stauffenberg wurde bekannt durch …",
+    "options": [
+      "eine Goldmedaille bei den Olympischen Spielen 1936.",
+      "den Bau des Reichstagsgebäudes.",
+      "den Aufbau der Wehrmacht.",
+      "das Attentat auf Hitler am 20. Juli 1944."
+    ],
+    "answerIndex": 3,
+    "answerText": "das Attentat auf Hitler am 20. Juli 1944.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 154
+  },
+  {
+    "id": 163,
+    "text": "In welchem Jahr zerstörten die Nationalsozialisten Synagogen und jüdische Geschäfte in Deutschland?",
+    "options": [
+      "1925",
+      "1930",
+      "1938",
+      "1945"
+    ],
+    "answerIndex": 2,
+    "answerText": "1938",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 155
+  },
+  {
+    "id": 164,
+    "text": "Was passierte am 9. November 1938 in Deutschland?",
+    "options": [
+      "Mit dem Angriff auf Polen beginnt der Zweite Weltkrieg.",
+      "Die Nationalsozialisten verlieren eine Wahl und lösen den Reichstag auf.",
+      "Jüdische Geschäfte und Synagogen werden durch Nationalsozialisten und ihre Anhänger zerstört.",
+      "Hitler wird Reichspräsident und lässt alle Parteien verbieten."
+    ],
+    "answerIndex": 2,
+    "answerText": "Jüdische Geschäfte und Synagogen werden durch Nationalsozialisten und ihre Anhänger zerstört.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 156
+  },
+  {
+    "id": 165,
+    "text": "Wie hieß der erste Bundeskanzler der Bundesrepublik Deutschland?",
+    "options": [
+      "Konrad Adenauer",
+      "Kurt Georg Kiesinger",
+      "Helmut Schmidt",
+      "Willy Brandt"
+    ],
+    "answerIndex": 0,
+    "answerText": "Konrad Adenauer",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 157
+  },
+  {
+    "id": 166,
+    "text": "Bei welchen Demonstrationen in Deutschland riefen die Menschen \"Wir sind das Volk\"?",
+    "options": [
+      "beim Arbeiteraufstand 1953 in der DDR",
+      "bei den Demonstrationen 1968 in der Bundesrepublik Deutschland",
+      "bei den Anti-Atomkraft-Demonstrationen 1985 in der Bundesrepublik Deutschland",
+      "bei den Montagsdemonstrationen 1989 in der DDR"
+    ],
+    "answerIndex": 3,
+    "answerText": "bei den Montagsdemonstrationen 1989 in der DDR",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 158
+  },
+  {
+    "id": 167,
+    "text": "Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als \"Alliierte Besatzungsmächte\" bezeichnet?",
+    "options": [
+      "Sowjetunion, Großbritannien, Polen, Schweden",
+      "Frankreich, Sowjetunion, Italien, Japan",
+      "USA, Sowjetunion, Spanien, Portugal",
+      "USA, Sowjetunion, Großbritannien, Frankreich"
+    ],
+    "answerIndex": 3,
+    "answerText": "USA, Sowjetunion, Großbritannien, Frankreich",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 159
+  },
+  {
+    "id": 168,
+    "text": "Welches Land war keine \"Alliierte Besatzungsmacht\" in Deutschland?",
+    "options": [
+      "Sowjetunion",
+      "Frankreich",
+      "Japan"
+    ],
+    "answerIndex": 2,
+    "answerText": "Japan",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 160
+  },
+  {
+    "id": 169,
+    "text": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+    "options": [
+      "1939",
+      "1945",
+      "1949",
+      "1951"
+    ],
+    "answerIndex": 2,
+    "answerText": "1949",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 161
+  },
+  {
+    "id": 170,
+    "text": "Was gab es während der Zeit des Nationalsozialismus in Deutschland?",
+    "options": [
+      "das Verbot von Parteien",
+      "das Recht zur freien Entfaltung der Persönlichkeit",
+      "Pressefreiheit",
+      "den Schutz der Menschenwürde"
+    ],
+    "answerIndex": 0,
+    "answerText": "das Verbot von Parteien",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 162
+  },
+  {
+    "id": 171,
+    "text": "Soziale Marktwirtschaft bedeutet, die Wirtschaft …",
+    "options": [
+      "steuert sich allein nach Angebot und Nachfrage.",
+      "wird vom Staat geplant und gesteuert, Angebot und Nachfrage werden nicht berücksichtigt.",
+      "richtet sich nach der Nachfrage im Ausland.",
+      "richtet sich nach Angebot und Nachfrage, aber der Staat sorgt für einen sozialen Ausgleich."
+    ],
+    "answerIndex": 3,
+    "answerText": "richtet sich nach Angebot und Nachfrage, aber der Staat sorgt für einen sozialen Ausgleich.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 163
+  },
+  {
+    "id": 172,
+    "text": "In welcher Besatzungszone wurde die DDR gegründet? In der …",
+    "options": [
+      "amerikanischen Besatzungszone",
+      "französischen Besatzungszone",
+      "britischen Besatzungszone",
+      "sowjetischen Besatzungszone"
+    ],
+    "answerIndex": 3,
+    "answerText": "sowjetischen Besatzungszone",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 164
+  },
+  {
+    "id": 173,
+    "text": "Die Bundesrepublik Deutschland ist ein Gründungsmitglied …",
+    "options": [
+      "des Nordatlantikpakts (NATO).",
+      "der Vereinten Nationen (VN).",
+      "der Europäischen Union (EU).",
+      "des Warschauer Pakts."
+    ],
+    "answerIndex": 2,
+    "answerText": "der Europäischen Union (EU).",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 165
+  },
+  {
+    "id": 174,
+    "text": "Wann wurde die DDR gegründet?",
+    "options": [
+      "1947",
+      "1949",
+      "1953",
+      "1956"
+    ],
+    "answerIndex": 1,
+    "answerText": "1949",
+    "category": "general",
+    "matchConfidence": 1,
+      "matchedWebQuestionId": 166
+  },
+  {
+    "id": 175,
+    "text": "Wie viele Besatzungszonen gab es in Deutschland nach dem Zweiten Weltkrieg?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 1,
+    "answerText": "4",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 176,
+    "text": "Wie waren die Besatzungszonen Deutschlands nach 1945 verteilt?",
+    "options": [
+      "1=Großbritannien, 2=Sowjetunion, 3=Frankreich, 4=USA",
+      "1=Sowjetunion, 2=Großbritannien, 3=USA, 4=Frankreich",
+      "1=Großbritannien, 2=Sowjetunion, 3=USA, 4=Frankreich",
+      "1=Großbritannien, 2=USA, 3=Sowjetunion, 4=Frankreich"
+    ],
+    "answerIndex": 2,
+    "answerText": "1=Großbritannien, 2=Sowjetunion, 3=USA, 4=Frankreich",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 167
+  },
+  {
+    "id": 177,
+    "text": "Welche deutsche Stadt wurde nach dem Zweiten Weltkrieg in vier Sektoren aufgeteilt?",
+    "options": [
+      "München",
+      "Berlin",
+      "Dresden",
+      "Frankfurt/Oder"
+    ],
+    "answerIndex": 1,
+    "answerText": "Berlin",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 168
+  },
+  {
+    "id": 178,
+    "text": "Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?",
+    "options": [
+      "Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger.",
+      "Die amerikanischen Soldatinnen und Soldaten hatten beim Landtransport Angst vor Überfällen.",
+      "Für Großbritannien war die Versorgung über die Luftbrücke schneller.",
+      "Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege."
+    ],
+    "answerIndex": 3,
+    "answerText": "Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 169
+  },
+  {
+    "id": 179,
+    "text": "Wie endete der Zweite Weltkrieg in Europa offiziell?",
+    "options": [
+      "mit dem Tod Adolf Hitlers",
+      "durch die bedingungslose Kapitulation Deutschlands",
+      "mit dem Rückzug der Deutschen aus den besetzten Gebieten",
+      "durch eine Revolution in Deutschland"
+    ],
+    "answerIndex": 1,
+    "answerText": "durch die bedingungslose Kapitulation Deutschlands",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 170
+  },
+  {
+    "id": 180,
+    "text": "Der erste Bundeskanzler der Bundesrepublik Deutschland war …",
+    "options": [
+      "Ludwig Erhard.",
+      "Willy Brandt.",
+      "Konrad Adenauer.",
+      "Gerhard Schröder."
+    ],
+    "answerIndex": 2,
+    "answerText": "Konrad Adenauer.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 171
+  },
+  {
+    "id": 181,
+    "text": "Was wollte Willy Brandt mit seinem Kniefall 1970 im ehemaligen jüdischen Ghetto in Warschau ausdrücken? © Bundesregierung/Engelbert Reineke",
+    "options": [
+      "Er hat sich den ehemaligen Alliierten unterworfen.",
+      "Er bat Polen und die polnischen Juden um Vergebung.",
+      "Er zeigte seine Demut vor dem Warschauer Pakt.",
+      "Er sprach ein Gebet am Grab des Unbekannten Soldaten."
+    ],
+    "answerIndex": 1,
+    "answerText": "Er bat Polen und die polnischen Juden um Vergebung.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 172
+  },
+  {
+    "id": 182,
+    "text": "Wie heißt das jüdische Gebetshaus?",
+    "options": [
+      "Basilika",
+      "Moschee",
+      "Synagoge",
+      "Kirche"
+    ],
+    "answerIndex": 2,
+    "answerText": "Synagoge",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 173
+  },
+  {
+    "id": 183,
+    "text": "Wann war in der Bundesrepublik Deutschland das \"Wirtschaftswunder\"?",
+    "options": [
+      "40er Jahre",
+      "50er Jahre",
+      "70er Jahre",
+      "80er Jahre"
+    ],
+    "answerIndex": 1,
+    "answerText": "50er Jahre",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 174
+  },
+  {
+    "id": 184,
+    "text": "184. \tAuf welcher rechtlichen Grundlage wurde der Staat Israel gegründet?",
+    "options": [
+      "eine Resolution der Vereinten Nationen",
+      "ein Beschluss des Zionistenkongresses",
+      "ein Vorschlag der Bundesregierung",
+      "ein Vorschlag der UdSSR"
+    ],
+    "answerIndex": 0,
+    "answerText": "eine Resolution der Vereinten Nationen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 175
+  },
+  {
+    "id": 185,
+    "text": "Wofür stand der Ausdruck \"Eiserner Vorhang\"? Für die Abschottung …",
+    "options": [
+      "des Warschauer Pakts gegen den Westen",
+      "Norddeutschlands gegen Süddeutschland",
+      "Nazi-Deutschlands gegen die Alliierten",
+      "Europas gegen die USA"
+    ],
+    "answerIndex": 0,
+    "answerText": "des Warschauer Pakts gegen den Westen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 176
+  },
+  {
+    "id": 186,
+    "text": "Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?",
+    "options": [
+      "1. Mai",
+      "17. Juni",
+      "20. Juli",
+      "9. November"
+    ],
+    "answerIndex": 1,
+    "answerText": "17. Juni",
+    "category": "general",
+       "matchConfidence": 1
+  },
+  {
+    "id": 187,
+    "text": "Welcher deutsche Staat hatte eine schwarz-rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?",
+    "options": [
+      "Preußen",
+      "Bundesrepublik Deutschland",
+      "\"Drittes Reich\""
+    ],
+    "answerIndex": 0,
+    "answerText": "Preußen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 178
+  },
+  {
+    "id": 188,
+    "text": "In welchem Jahr wurde die Mauer in Berlin gebaut?",
+    "options": [
+      "1953",
+      "1956",
+      "1959",
+      "1961"
+    ],
+    "answerIndex": 3,
+    "answerText": "1961",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 179
+  },
+  {
+    "id": 189,
+    "text": "Wann baute die DDR die Mauer in Berlin?",
+    "options": [
+      "1919",
+      "1933",
+      "1961",
+      "1990"
+    ],
+    "answerIndex": 2,
+    "answerText": "1961",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 180
+  },
+  {
+    "id": 190,
+    "text": "Was bedeutet die Abkürzung DDR?",
+    "options": [
+      "Dritter Deutscher Rundfunk",
+      "Die Deutsche Republik",
+      "Dritte Deutsche Republik",
+      "Deutsche Demokratische Republik"
+    ],
+    "answerIndex": 3,
+    "answerText": "Deutsche Demokratische Republik",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 181
+  },
+  {
+    "id": 191,
+    "text": "Wann wurde die Mauer in Berlin für alle geöffnet?",
+    "options": [
+      "1987",
+      "1989",
+      "1992",
+      "1995"
+    ],
+    "answerIndex": 1,
+    "answerText": "1989",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 182
+  },
+  {
+    "id": 192,
+    "text": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+    "options": [
+      "Brandenburg",
+      "Bayern",
+      "Saarland",
+      "Hessen"
+    ],
+    "answerIndex": 0,
+    "answerText": "Brandenburg",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 183
+  },
+  {
+    "id": 193,
+    "text": "Von 1961 bis 1989 war Berlin …",
+    "options": [
+      "ohne Bürgermeister.",
+      "ein eigener Staat.",
+      "durch eine Mauer geteilt.",
+      "nur mit dem Flugzeug erreichbar."
+    ],
+    "answerIndex": 2,
+    "answerText": "durch eine Mauer geteilt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 184
+  },
+  {
+    "id": 194,
+    "text": "Am 3. Oktober feiert man in Deutschland den Tag der Deutschen …",
+    "options": [
+      "Einheit.",
+      "Nation.",
+      "Bundesländer.",
+      "Städte."
+    ],
+    "answerIndex": 0,
+    "answerText": "Einheit.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 185
+  },
+  {
+    "id": 195,
+    "text": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+    "options": [
+      "Hessen",
+      "Sachsen-Anhalt",
+      "Nordrhein-Westfalen",
+      "Saarland"
+    ],
+    "answerIndex": 1,
+    "answerText": "Sachsen-Anhalt",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 186
+  },
+  {
+    "id": 196,
+    "text": "Warum nennt man die Zeit im Herbst 1989 in der DDR \"Die Wende\"? In dieser Zeit veränderte sich die DDR politisch …",
+    "options": [
+      "von einer Diktatur zur Demokratie.",
+      "von einer liberalen Marktwirtschaft zum Sozialismus.",
+      "von einer Monarchie zur Sozialdemokratie.",
+      "von einem religiösen Staat zu einem kommunistischen Staat."
+    ],
+    "answerIndex": 0,
+    "answerText": "von einer Diktatur zur Demokratie.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 187
+  },
+  {
+    "id": 197,
+    "text": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+    "options": [
+      "Thüringen",
+      "Hessen",
+      "Bayern",
+      "Bremen"
+    ],
+    "answerIndex": 0,
+    "answerText": "Thüringen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 188
+  },
+  {
+    "id": 198,
+    "text": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+    "options": [
+      "Bayern",
+      "Niedersachsen",
+      "Sachsen",
+      "Baden-Württemberg"
+    ],
+    "answerIndex": 1,
+    "answerText": "Niedersachsen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 189
+  },
+  {
+    "id": 199,
+    "text": "Mit der Abkürzung \"Stasi\" meinte man in der DDR …",
+    "options": [
+      "das Parlament.",
+      "das Ministerium für Staatssicherheit.",
+      "eine regierende Partei.",
+      "das Ministerium für Volksbildung."
+    ],
+    "answerIndex": 1,
+    "answerText": "das Ministerium für Staatssicherheit.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 190
+  },
+  {
+    "id": 200,
+    "text": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+    "options": [
+      "Hessen",
+      "Schleswig-Holstein",
+      "Mecklenburg-Vorpommern",
+      "Saarland"
+    ],
+    "answerIndex": 2,
+    "answerText": "Mecklenburg-Vorpommern",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 191
+  },
+  {
+    "id": 201,
+    "text": "Welche der folgenden Auflistungen enthält nur Bundesländer, die zum Gebiet der früheren DDR gehörten?",
+    "options": [
+      "Niedersachsen, Nordrhein-Westfalen, Hessen, Schleswig-Holstein, Brandenburg",
+      "Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen",
+      "Bayern, Baden-Württemberg, Rheinland-Pfalz, Thüringen, Sachsen",
+      "Sachsen, Thüringen, Hessen, Niedersachen, Brandenburg"
+    ],
+    "answerIndex": 1,
+    "answerText": "Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 192
+  },
+  {
+    "id": 202,
+    "text": "Zu wem gehörte die DDR im \"Kalten Krieg\"?",
+    "options": [
+      "zu den Westmächten",
+      "zum Warschauer Pakt",
+      "zur NATO",
+      "zu den blockfreien Staaten"
+    ],
+    "answerIndex": 1,
+    "answerText": "zum Warschauer Pakt",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 193
+  },
+  {
+    "id": 203,
+    "text": "Wie hieß das Wirtschaftssystem der DDR?",
+    "options": [
+      "Marktwirtschaft",
+      "Planwirtschaft",
+      "Angebot und Nachfrage",
+      "Kapitalismus"
+    ],
+    "answerIndex": 1,
+    "answerText": "Planwirtschaft",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 194
+  },
+  {
+    "id": 204,
+    "text": "Wie wurden die Bundesrepublik Deutschland und die DDR zu einem Staat?",
+    "options": [
+      "Die Bundesrepublik hat die DDR besetzt.",
+      "Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten.",
+      "Die westlichen Bundesländer sind der DDR beigetreten.",
+      "Die DDR hat die Bundesrepublik Deutschland besetzt."
+    ],
+    "answerIndex": 1,
+    "answerText": "Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 195
+  },
+  {
+    "id": 205,
+    "text": "Mit dem Beitritt der DDR zur Bundesrepublik Deutschland gehören die neuen Bundesländer nun auch …",
+    "options": [
+      "zur Europäischen Union.",
+      "zum Warschauer Pakt.",
+      "zur OPEC.",
+      "zur Europäischen Verteidigungsgemeinschaft."
+    ],
+    "answerIndex": 0,
+    "answerText": "zur Europäischen Union.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 196
+  },
+  {
+    "id": 206,
+    "text": "206. \tWoran erinnern die sogenannten „Stolpersteine“ in Deutschland?",
+    "options": [
+      "an berühmte deutsche Politikerinnen und Politiker",
+      "an die Opfer des Nationalsozialismus",
+      "an Verkehrstote",
+      "an bekannte jüdische Musiker"
+    ],
+    "answerIndex": 1,
+    "answerText": "an die Opfer des Nationalsozialismus",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 197
+  },
+  {
+    "id": 207,
+    "text": "In welchem Militärbündnis war die DDR Mitglied?",
+    "options": [
+      "in der NATO",
+      "im Rheinbund",
+      "im Warschauer Pakt",
+      "im Europabündnis"
+    ],
+    "answerIndex": 2,
+    "answerText": "im Warschauer Pakt",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 198
+  },
+  {
+    "id": 208,
+    "text": "Was war die \"Stasi\"?",
+    "options": [
+      "der Geheimdienst im \"Dritten Reich\"",
+      "eine berühmte deutsche Gedenkstätte",
+      "der Geheimdienst der DDR",
+      "ein deutscher Sportverein während des Zweiten Weltkrieges"
+    ],
+    "answerIndex": 2,
+    "answerText": "der Geheimdienst der DDR",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 199
+  },
+  {
+    "id": 209,
+    "text": "Welches war das Wappen der Deutschen Demokratischen Republik?",
+    "image":"data/images/question209.png",
+    "options": [
+      "Bild 1",
+      "Bild 2",
+      "Bild 3",
+      "Bild 4"
+    ],
+    "answerIndex": 3,
+    "answerText": "Bild 4",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 210,
+    "text": "Was ereignete sich am 17. Juni 1953 in der DDR?",
+    "options": [
+      "der feierliche Beitritt zum Warschauer Pakt",
+      "landesweite Streiks und ein Volksaufstand",
+      "der 1. SED-Parteitag",
+      "der erste Besuch Fidel Castros"
+    ],
+    "answerIndex": 1,
+    "answerText": "landesweite Streiks und ein Volksaufstand",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 200
+  },
+  {
+    "id": 211,
+    "text": "Welcher Politiker steht für die \"Ostverträge\"?",
+    "options": [
+      "Helmut Kohl",
+      "Willy Brandt",
+      "Michail Gorbatschow",
+      "Ludwig Erhard"
+    ],
+    "answerIndex": 1,
+    "answerText": "Willy Brandt",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 201
+  },
+  {
+    "id": 212,
+    "text": "Wie heißt Deutschland mit vollem Namen?",
+    "options": [
+      "Bundesstaat Deutschland",
+      "Bundesländer Deutschland",
+      "Bundesrepublik Deutschland",
+      "Bundesbezirk Deutschland"
+    ],
+    "answerIndex": 2,
+    "answerText": "Bundesrepublik Deutschland",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 202
+  },
+  {
+    "id": 213,
+    "text": "Wie viele Einwohner hat Deutschland?",
+    "options": [
+      "70 Millionen",
+      "78 Millionen",
+      "84 Millionen",
+      "90 Millionen"
+    ],
+    "answerIndex": 2,
+    "answerText": "84 Millionen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 203
+  },
+  {
+    "id": 214,
+    "text": "Welche Farben hat die deutsche Flagge?",
+    "options": [
+      "schwarz-rot-gold",
+      "rot-weiß-schwarz",
+      "schwarz-rot-grün",
+      "schwarz-gelb-rot"
+    ],
+    "answerIndex": 0,
+    "answerText": "schwarz-rot-gold",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 204
+  },
+  {
+    "id": 215,
+    "text": "Wer wird als \"Kanzler der Deutschen Einheit\" bezeichnet?",
+    "options": [
+      "Gerhard Schröder",
+      "Helmut Kohl",
+      "Konrad Adenauer",
+      "Helmut Schmidt"
+    ],
+    "answerIndex": 1,
+    "answerText": "Helmut Kohl",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 205
+  },
+  {
+    "id": 216,
+    "text": "Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen? © Deutscher Bundestag/Janine Schmitz",
+    "options": [
+      "der Bundesadler",
+      "die Fahne der Stadt Berlin",
+      "der Reichsadler",
+      "die Reichskrone"
+    ],
+    "answerIndex": 0,
+    "answerText": "der Bundesadler",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 206
+  },
+  {
+    "id": 217,
+    "text": "In welchem Zeitraum gab es die Deutsche Demokratische Republik (DDR)?",
+    "options": [
+      "1919 bis 1927",
+      "1933 bis 1945",
+      "1945 bis 1961",
+      "1949 bis 1990"
+    ],
+    "answerIndex": 3,
+    "answerText": "1949 bis 1990",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 207
+  },
+  {
+    "id": 218,
+    "text": "Wie viele Bundesländer kamen bei der Wiedervereinigung 1990 zur Bundesrepublik Deutschland hinzu?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answerIndex": 1,
+    "answerText": "5",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 219,
+    "text": "Die Bundesrepublik Deutschland hat die Grenzen von heute seit …",
+    "options": [
+      "1933",
+      "1949",
+      "1971",
+      "1990"
+    ],
+    "answerIndex": 3,
+    "answerText": "1990",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 208
+  },
+  {
+    "id": 220,
+    "text": "Der 27. Januar ist in Deutschland ein offizieller Gedenktag. Woran erinnert dieser Tag?",
+    "options": [
+      "an das Ende des Zweiten Weltkrieges",
+      "an die Verabschiedung des Grundgesetzes",
+      "an die Wiedervereinigung Deutschlands",
+      "an die Opfer des Nationalsozialismus (Tag der Befreiung des Vernichtungslagers Auschwitz)"
+    ],
+    "answerIndex": 3,
+    "answerText": "an die Opfer des Nationalsozialismus (Tag der Befreiung des Vernichtungslagers Auschwitz)",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 209
+  },
+  {
+    "id": 221,
+    "text": "Deutschland ist Mitglied des Schengener Abkommens. Was bedeutet das?",
+    "options": [
+      "Deutsche können in viele Länder Europas ohne Passkontrolle reisen.",
+      "Alle Menschen können ohne Personenkontrolle in Deutschland einreisen.",
+      "Deutsche können ohne Passkontrolle in jedes Land reisen.",
+      "Deutsche können in jedem Land mit dem Euro bezahlen."
+    ],
+    "answerIndex": 0,
+    "answerText": "Deutsche können in viele Länder Europas ohne Passkontrolle reisen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 210
+  },
+  {
+    "id": 222,
+    "text": "Welches Land ist ein Nachbarland von Deutschland?",
+    "options": [
+      "Ungarn",
+      "Portugal",
+      "Spanien",
+      "Schweiz"
+    ],
+    "answerIndex": 3,
+    "answerText": "Schweiz",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 211
+  },
+  {
+    "id": 223,
+    "text": "Welches Land ist ein Nachbarland von Deutschland?",
+    "options": [
+      "Rumänien",
+      "Bulgarien",
+      "Polen",
+      "Griechenland"
+    ],
+    "answerIndex": 2,
+    "answerText": "Polen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 212
+  },
+  {
+    "id": 224,
+    "text": "Was bedeutet die Abkürzung EU?",
+    "options": [
+      "Europäische Unternehmen",
+      "Europäische Union",
+      "Einheitliche Union",
+      "Euro Union"
+    ],
+    "answerIndex": 1,
+    "answerText": "Europäische Union",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 213
+  },
+  {
+    "id": 225,
+    "text": "In welchem anderen Land gibt es eine große deutschsprachige Bevölkerung?",
+    "options": [
+      "Tschechien",
+      "Norwegen",
+      "Spanien",
+      "Österreich"
+    ],
+    "answerIndex": 3,
+    "answerText": "Österreich",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 214
+  },
+  {
+    "id": 226,
+    "text": "Welche ist die Flagge der Europäischen Union?",
+    "image":"data/images/question_226.png",
+    "options": [
+      "Bild 1",
+      "Bild 2",
+      "Bild 3",
+      "Bild 4"
+    ],
+    "answerIndex": 1,
+    "answerText": "Bild 2",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 227,
+    "text": "Welches Land ist ein Nachbarland von Deutschland?",
+    "options": [
+      "Finnland",
+      "Dänemark",
+      "Norwegen",
+      "Schweden"
+    ],
+    "answerIndex": 1,
+    "answerText": "Dänemark",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 215
+  },
+  {
+    "id": 228,
+    "text": "Wie wird der Beitritt der DDR zur Bundesrepublik Deutschland im Jahr 1990 allgemein genannt?",
+    "options": [
+      "NATO-Osterweiterung",
+      "EU-Osterweiterung",
+      "Deutsche Wiedervereinigung",
+      "Europäische Gemeinschaft"
+    ],
+    "answerIndex": 2,
+    "answerText": "Deutsche Wiedervereinigung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 216
+  },
+  {
+    "id": 229,
+    "text": "Welches Land ist ein Nachbarland von Deutschland?",
+    "options": [
+      "Spanien",
+      "Bulgarien",
+      "Norwegen",
+      "Luxemburg"
+    ],
+    "answerIndex": 3,
+    "answerText": "Luxemburg",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 217
+  },
+  {
+    "id": 230,
+    "text": "Das Europäische Parlament wird regelmäßig gewählt, nämlich alle …",
+    "options": [
+      "5 Jahre.",
+      "6 Jahre.",
+      "7 Jahre.",
+      "8 Jahre."
+    ],
+    "answerIndex": 0,
+    "answerText": "5 Jahre.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 218
+  },
+  {
+    "id": 231,
+    "text": "Was bedeutet der Begriff \"europäische Integration\"?",
+    "options": [
+      "Damit sind amerikanische Einwanderinnen und Einwanderer in Europa gemeint.",
+      "Der Begriff meint den Einwanderungsstopp nach Europa.",
+      "Damit sind europäische Auswanderinnen und Auswanderer in den USA gemeint.",
+      "Der Begriff meint den Zusammenschluss europäischer Staaten zur EU."
+    ],
+    "answerIndex": 3,
+    "answerText": "Der Begriff meint den Zusammenschluss europäischer Staaten zur EU.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 219
+  },
+  {
+    "id": 232,
+    "text": "Wer wird bei der Europawahl gewählt?",
+    "options": [
+      "die Europäische Kommission",
+      "die Länder, die in die EU eintreten dürfen",
+      "die Abgeordneten des Europäischen Parlaments",
+      "die europäische Verfassung"
+    ],
+    "answerIndex": 2,
+    "answerText": "die Abgeordneten des Europäischen Parlaments",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 220
+  },
+  {
+    "id": 233,
+    "text": "Welches Land ist ein Nachbarland von Deutschland?",
+    "options": [
+      "Tschechien",
+      "Bulgarien",
+      "Griechenland",
+      "Portugal"
+    ],
+    "answerIndex": 0,
+    "answerText": "Tschechien",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 221
+  },
+  {
+    "id": 234,
+    "text": "Wo ist ein Sitz des Europäischen Parlaments?",
+    "options": [
+      "London",
+      "Paris",
+      "Berlin",
+      "Straßburg"
+    ],
+    "answerIndex": 3,
+    "answerText": "Straßburg",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 222
+  },
+  {
+    "id": 235,
+    "text": "Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich? © Bundesregierung/Richard Schulze-Vorberg",
+    "image":"data/images/question_235.png",
+    "options": [
+      "Freundschaft zwischen England und Deutschland",
+      "Reisefreiheit in alle Länder der EU",
+      "Frieden und Sicherheit in den Ländern der EU",
+      "einheitliche Feiertage in den Ländern der EU"
+    ],
+    "answerIndex": 2,
+    "answerText": "Frieden und Sicherheit in den Ländern der EU",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 223
+  },
+    {
+    "id": 236,
+    "text": "Wie viele Mitgliedstaaten hat die EU heute?",
+    "options": [
+      "21",
+      "23",
+      "25",
+      "27"
+    ],
+    "answerIndex": 3,
+    "answerText": "27",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 237,
+    "text": "2007 wurde das 50-jährige Jubiläum der \"Römischen Verträge\" gefeiert. Was war der Inhalt der Verträge?",
+    "options": [
+      "Beitritt Deutschlands zur NATO",
+      "Gründung der Europäischen Wirtschaftsgemeinschaft (EWG)",
+      "Verpflichtung Deutschlands zu Reparationsleistungen",
+      "Festlegung der Oder-Neiße-Linie als Ostgrenze"
+    ],
+    "answerIndex": 1,
+    "answerText": "Gründung der Europäischen Wirtschaftsgemeinschaft (EWG)",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 224
+  },
+  {
+    "id": 238,
+    "text": "An welchen Orten arbeitet das Europäische Parlament?",
+    "options": [
+      "Paris, London und Den Haag",
+      "Straßburg, Luxemburg und Brüssel",
+      "Rom, Bern und Wien",
+      "Bonn, Zürich und Mailand"
+    ],
+    "answerIndex": 1,
+    "answerText": "Straßburg, Luxemburg und Brüssel",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 225
+  },
+  {
+    "id": 239,
+    "text": "Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?",
+    "options": [
+      "durch die \"Hamburger Verträge\"",
+      "durch die \"Römischen Verträge\"",
+      "durch die \"Pariser Verträge\"",
+      "durch die \"Londoner Verträge\""
+    ],
+    "answerIndex": 1,
+    "answerText": "durch die \"Römischen Verträge\"",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 226
+  },
+  {
+    "id": 240,
+    "text": "Seit wann bezahlt man in Deutschland mit dem Euro in bar?",
+    "options": [
+      "1995",
+      "1998",
+      "2002",
+      "2005"
+    ],
+    "answerIndex": 2,
+    "answerText": "2002",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 227
+  },
+  {
+    "id": 241,
+    "text": "Frau Seger bekommt ein Kind. Was muss sie tun, um Elterngeld zu erhalten?",
+    "options": [
+      "Sie muss an ihre Krankenkasse schreiben.",
+      "Sie muss einen Antrag bei der Elterngeldstelle stellen.",
+      "Sie muss nichts tun, denn sie bekommt automatisch Elterngeld.",
+      "Sie muss das Arbeitsamt um Erlaubnis bitten."
+    ],
+    "answerIndex": 1,
+    "answerText": "Sie muss einen Antrag bei der Elterngeldstelle stellen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 228
+  },
+  {
+    "id": 242,
+    "text": "Wer entscheidet, ob ein Kind in Deutschland in den Kindergarten geht?",
+    "options": [
+      "der Staat",
+      "die Bundesländer",
+      "die Eltern/die Erziehungsberechtigten",
+      "die Schulen"
+    ],
+    "answerIndex": 2,
+    "answerText": "die Eltern/die Erziehungsberechtigten",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 229
+  },
+  {
+    "id": 243,
+    "text": "Maik und Sybille wollen mit Freunden an ihrem deutschen Wohnort eine Demonstration auf der Straße abhalten. Was müssen sie vorher tun?",
+    "options": [
+      "Sie müssen die Demonstration anmelden.",
+      "Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren.",
+      "Sie können gar nichts tun, denn Demonstrationen sind in Deutschland grundsätzlich verboten.",
+      "Maik und Sybille müssen einen neuen Verein gründen, weil nur Vereine demonstrieren dürfen."
+    ],
+    "answerIndex": 0,
+    "answerText": "Sie müssen die Demonstration anmelden.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 230
+  },
+  {
+    "id": 244,
+    "text": "Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?",
+    "options": [
+      "das Abitur",
+      "ein Diplom",
+      "die Prokura",
+      "eine Gesellenprüfung"
+    ],
+    "answerIndex": 0,
+    "answerText": "das Abitur",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 231
+  },
+  {
+    "id": 245,
+    "text": "Wer darf in Deutschland nicht als Paar zusammenleben?",
+    "options": [
+      "Hans (20 Jahre) und Marie (19 Jahre)",
+      "Tom (20 Jahre) und Klaus (45 Jahre)",
+      "Sofie (35 Jahre) und Lisa (40 Jahre)",
+      "Anne (13 Jahre) und Tim (25 Jahre)"
+    ],
+    "answerIndex": 3,
+    "answerText": "Anne (13 Jahre) und Tim (25 Jahre)",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 232
+  },
+   {
+    "id": 246,
+    "text": "Ab welchem Alter ist man in Deutschland volljährig?",
+    "options": [
+      "16",
+      "18",
+      "19",
+      "21"
+    ],
+    "answerIndex": 1,
+    "answerText": "18",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 247,
+    "text": "Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?",
+    "options": [
+      "Elternzeit",
+      "Mutterschutz",
+      "Geburtsvorbereitung",
+      "Wochenbett"
+    ],
+    "answerIndex": 1,
+    "answerText": "Mutterschutz",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 233
+  },
+   {
+    "id": 248,
+    "text": "Die Erziehung der Kinder ist in Deutschland vor allem Aufgabe …",
+    "options": [
+      "des Staates",
+      "der Eltern",
+      "der Großeltern",
+      "der Schulen"
+    ],
+    "answerIndex": 1,
+    "answerText": "der Eltern",
+    "category": "general",
+    "matchConfidence": 1
+  },
+  {
+    "id": 249,
+    "text": "Wer ist in Deutschland hauptsächlich verantwortlich für die Kindererziehung?",
+    "options": [
+      "der Staat",
+      "die Eltern",
+      "die Verwandten",
+      "die Schulen"
+    ],
+    "answerIndex": 1,
+    "answerText": "die Eltern",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 235
+  },
+  {
+    "id": 250,
+    "text": "In Deutschland hat man die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man",
+    "options": [
+      "katholisch ist.",
+      "gut ausgebildet ist.",
+      "eine Frau ist.",
+      "Mitglied einer Partei ist."
+    ],
+    "answerIndex": 1,
+    "answerText": "gut ausgebildet ist.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 236
+  },
+  {
+    "id": 251,
+    "text": "Wenn man in Deutschland ein Kind schlägt, …",
+    "options": [
+      "geht das niemanden etwas an.",
+      "geht das nur die Familie etwas an.",
+      "kann man dafür nicht bestraft werden.",
+      "kann man dafür bestraft werden."
+    ],
+    "answerIndex": 3,
+    "answerText": "kann man dafür bestraft werden.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 237
+  },
+  {
+    "id": 252,
+    "text": "In Deutschland …",
+    "options": [
+      "darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein.",
+      "kann man mehrere Ehepartnerinnen/Ehepartner gleichzeitig haben.",
+      "darf man nicht wieder heiraten, wenn man einmal verheiratet war.",
+      "darf eine Frau nicht wieder heiraten, wenn ihr Mann gestorben ist."
+    ],
+    "answerIndex": 0,
+    "answerText": "darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 238
+  },
+  {
+    "id": 253,
+    "text": "Wo müssen Sie sich anmelden, wenn Sie in Deutschland umziehen?",
+    "options": [
+      "beim Einwohnermeldeamt",
+      "beim Standesamt",
+      "beim Ordnungsamt",
+      "beim Gewerbeamt"
+    ],
+    "answerIndex": 0,
+    "answerText": "beim Einwohnermeldeamt",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 239
+  },
+  {
+    "id": 254,
+    "text": "In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das \"Trennungsjahr\" einhalten. Was bedeutet das?",
+    "options": [
+      "Der Scheidungsprozess dauert ein Jahr.",
+      "Die Ehegatten sind ein Jahr verheiratet, dann ist die Scheidung möglich.",
+      "Das Besuchsrecht für die Kinder gilt ein Jahr.",
+      "Die Ehegatten führen mindestens ein Jahr getrennt ihr eigenes Leben. Danach ist die Scheidung möglich."
+    ],
+    "answerIndex": 3,
+    "answerText": "Die Ehegatten führen mindestens ein Jahr getrennt ihr eigenes Leben. Danach ist die Scheidung möglich.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 240
+  },
+  {
+    "id": 255,
+    "text": "Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …",
+    "options": [
+      "Ordnungsamt.",
+      "Schulamt.",
+      "Jugendamt.",
+      "Gesundheitsamt."
+    ],
+    "answerIndex": 2,
+    "answerText": "Jugendamt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 241
+  },
+  {
+    "id": 256,
+    "text": "Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?",
+    "options": [
+      "eine Erlaubnis der Polizei",
+      "eine Genehmigung einer Partei",
+      "eine Genehmigung des Einwohnermeldeamts",
+      "eine Gaststättenerlaubnis von der zuständigen Behörde"
+    ],
+    "answerIndex": 3,
+    "answerText": "eine Gaststättenerlaubnis von der zuständigen Behörde",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 242
+  },
+  {
+    "id": 257,
+    "text": "Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an …",
+    "options": [
+      "einer Hochschule.",
+      "einem Abendgymnasium.",
+      "einer Hauptschule.",
+      "einer Privatuniversität."
+    ],
+    "answerIndex": 1,
+    "answerText": "einem Abendgymnasium.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 243
+  },
+  {
+    "id": 258,
+    "text": "Was darf das Jugendamt in Deutschland?",
+    "options": [
+      "Es entscheidet, welche Schule das Kind besucht.",
+      "Es kann ein Kind, das geschlagen wird oder hungern muss, aus der Familie nehmen.",
+      "Es bezahlt das Kindergeld an die Eltern.",
+      "Es kontrolliert, ob das Kind einen Kindergarten besucht."
+    ],
+    "answerIndex": 1,
+    "answerText": "Es kann ein Kind, das geschlagen wird oder hungern muss, aus der Familie nehmen.",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 259,
+    "text": "Das Berufsinformationszentrum BIZ bei der Bundesagentur für Arbeit in Deutschland hilft bei der …",
+    "options": [
+      "Rentenberechnung.",
+      "Lehrstellensuche.",
+      "Steuererklärung.",
+      "Krankenversicherung."
+    ],
+    "answerIndex": 1,
+    "answerText": "Lehrstellensuche.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 244
+  },
+  {
+    "id": 260,
+    "text": "In Deutschland hat ein Kind in der Schule …",
+    "options": [
+      "Recht auf unbegrenzte Freizeit.",
+      "Wahlfreiheit für alle Fächer.",
+      "Anspruch auf Schulgeld.",
+      "Anwesenheitspflicht."
+    ],
+    "answerIndex": 3,
+    "answerText": "Anwesenheitspflicht.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 245
+  },
+  {
+    "id": 261,
+    "text": "Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun?",
+    "options": [
+      "einer Hochschule.",
+      "einem Abendgymnasium.",
+      "einer Hauptschule.",
+      "einer Privatuniversität."
+    ],
+    "answerIndex": 1,
+    "answerText": "einem Abendgymnasium.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 243
+  },
+  {
+    "id": 262,
+    "text": "Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?",
+    "options": [
+      "Niemand darf z.B. wegen einer Behinderung benachteiligt werden.",
+      "Man darf andere Personen benachteiligen, wenn ausreichende persönliche Gründe hierfür vorliegen.",
+      "Niemand darf gegen Personen klagen, wenn sie benachteiligt wurden.",
+      "Es ist für alle Gesetz, benachteiligten Gruppen jährlich Geld zu spenden."
+    ],
+    "answerIndex": 0,
+    "answerText": "Niemand darf z.B. wegen einer Behinderung benachteiligt werden.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 247
+  },
+  {
+    "id": 263,
+    "text": "In Deutschland sind Jugendliche ab 14 Jahren strafmündig. Das bedeutet: Jugendliche, die 14 Jahre und älter sind und gegen Strafgesetze verstoßen, …",
+    "options": [
+      "werden bestraft.",
+      "werden wie Erwachsene behandelt.",
+      "werden nicht bestraft."
+    ],
+    "answerIndex": 0,
+    "answerText": "werden bestraft.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 248
+  },
+  {
+    "id": 264,
+    "text": "Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?",
+    "options": [
+      "am Rosenmontag",
+      "am Maifeiertag",
+      "beim Oktoberfest",
+      "an Pfingsten"
+    ],
+    "answerIndex": 0,
+    "answerText": "am Rosenmontag",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 249
+  },
+  {
+    "id": 265,
+    "text": "Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?",
+    "options": [
+      "zum Einwohnermeldeamt",
+      "zum Ordnungsamt",
+      "zur Agentur für Arbeit",
+      "zum Standesamt"
+    ],
+    "answerIndex": 3,
+    "answerText": "zum Standesamt",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 250
+  },
+  {
+    "id": 266,
+    "text": "Wann beginnt die gesetzliche Nachtruhe in Deutschland?",
+    "options": [
+      "wenn die Sonne untergeht",
+      "wenn die Nachbarn schlafen gehen",
+      "um 0 Uhr, Mitternacht",
+      "um 22 Uhr"
+    ],
+    "answerIndex": 3,
+    "answerText": "um 22 Uhr",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 251
+  },
+  {
+    "id": 267,
+    "text": "Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern",
+    "options": [
+      "Sie müssen die Entscheidung der volljährigen Tochter respektieren.",
+      "Sie haben das Recht, die Tochter in die elterliche Wohnung zurückzuholen.",
+      "Sie können zur Polizei gehen und die Tochter anzeigen.",
+      "Sie suchen einen anderen Mann für die Tochter."
+    ],
+    "answerIndex": 0,
+    "answerText": "Sie müssen die Entscheidung der volljährigen Tochter respektieren.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 252
+  },
+  {
+    "id": 268,
+    "text": "Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?",
+    "options": [
+      "Sie muss mindestens zehn Jahre in Deutschland leben, bevor sie den Führerschein machen kann.",
+      "Wenn sie kein Deutsch kann, darf sie keinen Führerschein haben.",
+      "Sie muss den Führerschein in dem Land machen, in dem man ihre Sprache spricht.",
+      "Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl."
+    ],
+    "answerIndex": 3,
+    "answerText": "Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 253
+  },
+  {
+    "id": 269,
+    "text": "In Deutschland haben Kinder ab dem Alter von drei Jahren bis zur Ersteinschulung einen Anspruch auf …",
+    "options": [
+      "monatliches Taschengeld.",
+      "einen Platz in einem Sportverein.",
+      "einen Kindergartenplatz.",
+      "einen Ferienpass."
+    ],
+    "answerIndex": 2,
+    "answerText": "einen Kindergartenplatz.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 254
+  },
+  {
+    "id": 270,
+    "text": "Die Volkshochschule in Deutschland ist eine Einrichtung …",
+    "options": [
+      "für den Religionsunterricht.",
+      "nur für Jugendliche.",
+      "zur Weiterbildung.",
+      "nur für Rentnerinnen und Rentner."
+    ],
+    "answerIndex": 2,
+    "answerText": "zur Weiterbildung.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 255
+  },
+  {
+    "id": 271,
+    "text": "Was ist in Deutschland ein Brauch zu Weihnachten?",
+    "options": [
+      "bunte Eier verstecken",
+      "einen Tannenbaum schmücken",
+      "sich mit Masken und Kostümen verkleiden",
+      "Kürbisse vor die Tür stellen"
+    ],
+    "answerIndex": 1,
+    "answerText": "einen Tannenbaum schmücken",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 256
+  },
+  {
+    "id": 272,
+    "text": "Welche Lebensform ist in Deutschland nicht erlaubt?",
+    "options": [
+      "Mann und Frau sind geschieden und leben mit neuen Partnern zusammen.",
+      "Zwei Frauen leben zusammen.",
+      "Ein alleinerziehender Vater lebt mit seinen zwei Kindern zusammen.",
+      "Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet."
+    ],
+    "answerIndex": 3,
+    "answerText": "Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 257
+  },
+  {
+    "id": 273,
+    "text": "Bei Erziehungsproblemen gehen Sie in Deutschland …",
+    "options": [
+      "zur Ärztin/zum Arzt.",
+      "zum Gesundheitsamt.",
+      "zum Einwohnermeldeamt.",
+      "zum Jugendamt."
+    ],
+    "answerIndex": 3,
+    "answerText": "zum Jugendamt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 258
+  },
+  {
+    "id": 274,
+    "text": "Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?",
+    "options": [
+      "das Schweigerecht",
+      "das Briefgeheimnis",
+      "die Schweigepflicht",
+      "die Meinungsfreiheit"
+    ],
+    "answerIndex": 1,
+    "answerText": "das Briefgeheimnis",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 259
+  },
+  {
+    "id": 275,
+    "text": "Was braucht man in Deutschland für eine Ehescheidung?",
+    "options": [
+      "die Einwilligung der Eltern",
+      "ein Attest einer Ärztin/eines Arztes",
+      "die Einwilligung der Kinder",
+      "die Unterstützung einer Anwältin/eines Anwalts"
+    ],
+    "answerIndex": 3,
+    "answerText": "die Unterstützung einer Anwältin/eines Anwalts",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 260
+  },
+  {
+    "id": 276,
+    "text": "Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?",
+    "options": [
+      "Ich kann nichts tun.",
+      "Ich muss mir diese Behandlung gefallen lassen.",
+      "Ich drohe der Person.",
+      "Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren."
+    ],
+    "answerIndex": 3,
+    "answerText": "Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 261
+  },
+  {
+    "id": 277,
+    "text": "Eine Frau, die ein zweijähriges Kind hat, bewirbt sich in Deutschland um eine Stelle. Was ist ein Beispiel für Diskriminierung? Sie bekommt die Stelle nur deshalb nicht, weil sie …",
+    "options": [
+      "kein Englisch spricht.",
+      "zu hohe Gehaltsvorstellungen hat.",
+      "keine Erfahrungen in diesem Beruf hat.",
+      "Mutter ist."
+    ],
+    "answerIndex": 3,
+    "answerText": "Mutter ist.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 262
+  },
+  {
+    "id": 278,
+    "text": "Ein Mann im Rollstuhl hat sich auf eine Stelle als Buchhalter beworben. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil er …",
+    "options": [
+      "im Rollstuhl sitzt.",
+      "keine Erfahrung hat.",
+      "zu hohe Gehaltsvorstellungen hat.",
+      "kein Englisch spricht."
+    ],
+    "answerIndex": 0,
+    "answerText": "im Rollstuhl sitzt.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 263
+  },
+  {
+    "id": 279,
+    "text": "In den meisten Mietshäusern in Deutschland gibt es eine \"Hausordnung\". Was steht in einer solchen \"Hausordnung\"? Sie nennt …",
+    "options": [
+      "Regeln für die Benutzung öffentlicher Verkehrsmittel.",
+      "alle Mieterinnen und Mieter im Haus.",
+      "Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen.",
+      "die Adresse des nächsten Ordnungsamtes."
+    ],
+    "answerIndex": 2,
+    "answerText": "Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 264
+  },
+  {
+    "id": 280,
+    "text": "Wenn Sie sich in Deutschland gegen einen falschen Steuerbescheid wehren wollen, müssen",
+    "options": [
+      "nichts machen.",
+      "den Bescheid wegwerfen.",
+      "Einspruch einlegen.",
+      "warten, bis ein anderer Bescheid kommt."
+    ],
+    "answerIndex": 2,
+    "answerText": "Einspruch einlegen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 265
+  },
+  {
+    "id": 281,
+    "text": "Zwei Freunde wollen in ein öffentliches Schwimmbad in Deutschland. Beide haben eine dunkle Hautfarbe und werden deshalb nicht hineingelassen. Welches Recht wird in dieser Situation verletzt? Das Recht auf …",
+    "options": [
+      "Meinungsfreiheit",
+      "Gleichbehandlung",
+      "Versammlungsfreiheit",
+      "Freizügigkeit"
+    ],
+    "answerIndex": 1,
+    "answerText": "Gleichbehandlung",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 266
+  },
+  {
+    "id": 282,
+    "text": "Welches Ehrenamt müssen deutsche Staatsbürgerinnen und Staatsbürger übernehmen, wenn sie dazu aufgefordert werden?",
+    "options": [
+      "Vereinstrainerin/Vereinstrainer",
+      "Wahlhelferin/Wahlhelfer",
+      "Bibliotheksaufsicht",
+      "Lehrerin/Lehrer"
+    ],
+    "answerIndex": 1,
+    "answerText": "Wahlhelferin/Wahlhelfer",
+    "category": "general",
+      "matchConfidence": 1
+  },
+  {
+    "id": 283,
+    "text": "Was tun Sie, wenn Sie eine falsche Rechnung von einer deutschen Behörde bekommen?",
+    "options": [
+      "Ich lasse die Rechnung liegen.",
+      "Ich lege Widerspruch bei der Behörde ein.",
+      "Ich schicke die Rechnung an die Behörde zurück.",
+      "Ich gehe mit der Rechnung zum Finanzamt."
+    ],
+    "answerIndex": 1,
+    "answerText": "Ich lege Widerspruch bei der Behörde ein.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 268
+  },
+  {
+    "id": 284,
+    "text": "Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man",
+    "options": [
+      "Es ist egal, was man lernt.",
+      "Erwachsene müssen auch nach der Ausbildung immer weiter lernen.",
+      "Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen.",
+      "Alle müssen früher aufhören zu arbeiten, weil sich alles ändert."
+    ],
+    "answerIndex": 1,
+    "answerText": "Erwachsene müssen auch nach der Ausbildung immer weiter lernen.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 269
+  },
+  {
+    "id": 285,
+    "text": "Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?",
+    "options": [
+      "Lohnsteuer",
+      "Beiträge zur Arbeitslosenversicherung",
+      "Beiträge zur Renten- und Krankenversicherung",
+      "Umsatzsteuer"
+    ],
+    "answerIndex": 3,
+    "answerText": "Umsatzsteuer",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 270
+  },
+  {
+    "id": 286,
+    "text": "Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?",
+    "options": [
+      "der Betriebsrat",
+      "die Betriebsprüferin/der Betriebsprüfer",
+      "die Betriebsgruppe",
+      "das Betriebsmanagement"
+    ],
+    "answerIndex": 0,
+    "answerText": "der Betriebsrat",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 271
+  },
+  {
+    "id": 287,
+    "text": "Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?",
+    "options": [
+      "die Gehaltszahlungen",
+      "die Arbeitszeit",
+      "die Kündigungsfrist",
+      "die Versicherungspflicht"
+    ],
+    "answerIndex": 2,
+    "answerText": "die Kündigungsfrist",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 272
+  },
+  {
+    "id": 288,
+    "text": "Woraus begründet sich Deutschlands besondere Verantwortung für Israel?",
+    "options": [
+      "aus der Mitgliedschaft in der Europäischen Union (EU)",
+      "aus den nationalsozialistischen Verbrechen gegen Juden",
+      "aus dem Grundgesetz der Bundesrepublik Deutschland",
+      "aus der christlichen Tradition"
+    ],
+    "answerIndex": 1,
+    "answerText": "aus den nationalsozialistischen Verbrechen gegen Juden",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 273
+  },
+  {
+    "id": 289,
+    "text": "Ein Mann mit dunkler Hautfarbe bewirbt sich um eine Stelle als Kellner in einem Restaurant in Deutschland. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil …",
+    "options": [
+      "seine Deutschkenntnisse zu gering sind.",
+      "er zu hohe Gehaltsvorstellungen hat.",
+      "er eine dunkle Haut hat.",
+      "er keine Erfahrungen im Beruf hat."
+    ],
+    "answerIndex": 2,
+    "answerText": "er eine dunkle Haut hat.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 274
+  },
+  {
+    "id": 290,
+    "text": "Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?",
+    "options": [
+      "eine Anzeige schreiben",
+      "den Fernseher reklamieren",
+      "das Gerät ungefragt austauschen",
+      "die Garantie verlängern"
+    ],
+    "answerIndex": 1,
+    "answerText": "den Fernseher reklamieren",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 275
+  },
+  {
+    "id": 291,
+    "text": "Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …",
+    "options": [
+      "es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.",
+      "das für die Statistik in Deutschland wichtig ist.",
+      "man mehr Steuern zahlen muss, wenn man nicht zu einer Kirche gehört.",
+      "die Kirche für die Steuererklärung verantwortlich ist."
+    ],
+    "answerIndex": 0,
+    "answerText": "es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 276
+  },
+  {
+    "id": 292,
+    "text": "Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?",
+    "options": [
+      "Es dürfen keine Moscheen gebaut werden.",
+      "Alle Menschen glauben an Gott.",
+      "Jeder kann glauben, was er möchte.",
+      "Der Staat entscheidet, an welchen Gott die Menschen glauben."
+    ],
+    "answerIndex": 2,
+    "answerText": "Jeder kann glauben, was er möchte.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 277
+  },
+  {
+    "id": 293,
+    "text": "Was ist in Deutschland ein Brauch zu Ostern?",
+    "options": [
+      "Kürbisse vor die Tür stellen",
+      "einen Tannenbaum schmücken",
+      "Eier bemalen",
+      "Raketen in die Luft schießen"
+    ],
+    "answerIndex": 2,
+    "answerText": "Eier bemalen",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 278
+  },
+  {
+    "id": 294,
+    "text": "Pfingsten ist ein …",
+    "options": [
+      "christlicher Feiertag.",
+      "deutscher Gedenktag.",
+      "internationaler Trauertag.",
+      "bayerischer Brauch."
+    ],
+    "answerIndex": 0,
+    "answerText": "christlicher Feiertag.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 279
+  },
+  {
+    "id": 295,
+    "text": "Welche Religion hat die europäische und deutsche Kultur geprägt?",
+    "options": [
+      "der Hinduismus",
+      "das Christentum",
+      "der Buddhismus",
+      "der Islam"
+    ],
+    "answerIndex": 1,
+    "answerText": "das Christentum",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 280
+  },
+  {
+    "id": 296,
+    "text": "In Deutschland nennt man die letzten vier Wochen vor Weihnachten …",
+    "options": [
+      "den Buß- und Bettag.",
+      "das Erntedankfest.",
+      "die Adventszeit.",
+      "Allerheiligen."
+    ],
+    "answerIndex": 2,
+    "answerText": "die Adventszeit.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 281
+  },
+  {
+    "id": 297,
+    "text": "Aus welchem Land sind die meisten Migrantinnen und Migranten nach Deutschland gekommen?",
+    "options": [
+      "Italien",
+      "Polen",
+      "Marokko",
+      "Türkei"
+    ],
+    "answerIndex": 3,
+    "answerText": "Türkei",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 282
+  },
+  {
+    "id": 298,
+    "text": "In der DDR lebten vor allem Migrantinnen und Migranten aus …",
+    "options": [
+      "Vietnam, Polen, Mosambik.",
+      "Frankreich, Rumänien, Somalia.",
+      "Chile, Ungarn, Simbabwe.",
+      "Nordkorea, Mexiko, Ägypten."
+    ],
+    "answerIndex": 0,
+    "answerText": "Vietnam, Polen, Mosambik.",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 283
+  },
+  {
+    "id": 299,
+    "text": "Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …",
+    "options": [
+      "Schwarzarbeiterinnen/Schwarzarbeiter.",
+      "Gastarbeiterinnen/Gastarbeiter.",
+      "Zeitarbeiterinnen/Zeitarbeiter.",
+      "Schichtarbeiterinnen/Schichtarbeiter."
+    ],
+    "answerIndex": 1,
+    "answerText": "Gastarbeiterinnen/Gastarbeiter.",
+    "category": "general",
+     "matchConfidence": 1
+  },
+  {
+    "id": 300,
+    "text": "Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?",
+    "options": [
+      "Italien",
+      "Spanien",
+      "Portugal",
+      "Türkei"
+    ],
+    "answerIndex": 0,
+    "answerText": "Italien",
+    "category": "general",
+    "matchConfidence": 1,
+    "matchedWebQuestionId": 285
+  },
+
+  {
+    "id": 301,
+    "text": "Welches Wappen gehört zum Freistaat Bayern?",
+    "image":"data/images/question_301.png",
+    "options": [
+      "Bild 1",
+      "Bild 2",
+      "Bild 3",
+      "Bild 4"
+    ],
+    "answerIndex": 1,
+    "answerText": "Bild 2",
+    "category": "Bayern"
+  },
+
+  {
+    "id": 302,
+    "text":"Welches ist ein Landkreis in Bayern?",
+    "options": [
+      "Prignitz",
+      "Rhein-Sieg-Kreis",
+      "Nordfriesland",
+      "Altötting"
+    ],
+    "answerIndex": 3,
+    "answerText": "Altötting",
+    "category": "Bayern"
+  },
+   {
+    "id": 303,
+    "text":"Für wie viele Jahre wird der Landtag in Bayern gewählt?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2,
+    "answerText": "5",
+    "category": "Bayern"
+  },
+   {
+    "id": 304,
+    "text":"Ab welchem Alter darf man in Bayern bei Kommunalwahlen wählen?",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "answerIndex": 2,
+    "answerText": "18",
+    "category": "Bayern"
+  },
+  {
+    "id": 305,
+    "text":"Welche Farben hat die Landesflagge von Bayern?",
+     "options": [
+      "blau-weiß-rot",
+      "weiß-blau",
+      "grün-weiß-rot",
+      "schwarz-gelb"
+    ],
+    "answerIndex": 1,
+    "answerText": "weiß-blau",
+    "category": "Bayern"
+  },
+  {
+    "id": 306,
+   "text":"Wo können Sie sich in Bayern über politische Themen informieren?",
+    "options": [
+      "beim Ordnungsamt der Gemeinde",
+      "bei der Landeszentrale für politische Bildung",
+      "bei der Verbraucherzentrale",
+      "bei den Kirchen"
+    ],
+    "answerIndex": 1,
+    "answerText": "bei der Landeszentrale für politische Bildung",
+    "category": "Bayern"
+  },
+  {
+    "id": 307,
+   "text":"Die Landeshauptstadt von Bayern heißt …",
+    "options": [
+      "Ingolstadt.",
+      "Regensburg.",
+      "Nürnberg.",
+      "München."
+    ],
+    "answerIndex": 3,
+    "answerText": "München.",
+    "category": "Bayern"
+  },
+   {
+    "id": 308,
+   "text":"Welches Bundesland ist Bayern?",
+   "image":"data/images/question_308.png",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 3,
+    "answerText": "München.",
+    "category": "Bayern"
+  },
+  {
+    "id": 309,
+    "text":"Wie nennt man die Regierungschefin/den Regierungschef in Bayern?",
+    "options": [
+      "Erster Minister/ Erste Ministerin",
+      "Premierminister/ Premierministerin",
+      "Bürgermeister/ Bürgermeisterin",
+      "Ministerpräsident/ Ministerpräsidentin"
+    ],
+    "answerIndex": 3,
+    "answerText": "Ministerpräsident/ Ministerpräsidentin",
+    "category": "Bayern"
+  },
+  {
+    "id": 310,
+    "text":"Welche Ministerin/welchen Minister hat Bayern nicht?",
+    "options": [
+      "Justizminister/ Justizministerin",
+      "Außenminister/ Außenministerin",
+      "Finanzminister/ Finanzministerin",
+      "Innenminister/ Innenministerin"
+    ],
+    "answerIndex": 1,
+    "answerText": "Außenminister/ Außenministerin",
+    "category": "Bayern"
+  }
+]

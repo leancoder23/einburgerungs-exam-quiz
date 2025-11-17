@@ -1,0 +1,13 @@
+{
+  "name": "einburgertest-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for Einbürgerungstest questions",
+  "main": "scraper.js",
+  "scripts": {
+    "scrape": "node scraper.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "puppeteer": "^22.15.0"
+  }
+}
